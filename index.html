@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>yaoxi | 瑶曦的个人主页 - 前端学习与探索</title>
-    <meta name="description" content="瑶曦 Yaoxi 的个人主页，记录前端学习方向、项目链接与联系方式，专注于 HTML5、CSS3 与 JavaScript 前端技术的学习与探索。">
-    <meta name="keywords" content="yaoxi, 瑶曦, 瑶曦个人主页, 前端开发, 个人网站, 独立博客, Web前端, PWA">
+    <title>Yaoxi | 瑶曦的个人主页 - 高一独立开发者</title>
+    <meta name="description" content="瑶曦 Yaoxi 的个人主页。高一在读独立开发者，在课余时间探索前端、Node.js 全栈服务与边缘计算，构建博客、壁纸站、AI 生图、统一认证与云存储池等线上项目。">
+    <meta name="keywords" content="yaoxi, 瑶曦, 个人主页, 独立开发者, 前端开发, Astro, Next.js, Cloudflare Workers, R2, SSO, PWA">
     <meta name="author" content="Yaoxi">
     <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
     <meta name="theme-color" content="#191715">
@@ -30,15 +30,15 @@
     </script>
 
     <meta property="og:type" content="profile">
-    <meta property="og:title" content="yaoxi | 瑶曦的个人主页">
-    <meta property="og:description" content="瑶曦 Yaoxi 的个人主页，记录前端学习方向、项目链接与联系方式，专注于 HTML5、CSS3 与 JavaScript 前端技术的学习与探索。">
+    <meta property="og:title" content="Yaoxi | 瑶曦的个人主页 - 高一独立开发者">
+    <meta property="og:description" content="高一在读独立开发者，在课余时间探索前端、Node.js 全栈服务与边缘计算，构建博客、壁纸站、AI 生图、统一认证与云存储池等线上项目。">
     <meta property="og:url" content="https://yaoxi.wiki/">
     <meta property="og:site_name" content="Yaoxi">
     <meta property="og:image" content="https://yaoxi.wiki/avatar.webp">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="yaoxi | 瑶曦的个人主页">
-    <meta name="twitter:description" content="瑶曦 Yaoxi 的个人主页，记录前端学习方向、项目链接与联系方式，专注于 HTML5、CSS3 与 JavaScript 前端技术的学习与探索。">
+    <meta name="twitter:title" content="Yaoxi | 瑶曦的个人主页 - 高一独立开发者">
+    <meta name="twitter:description" content="高一在读独立开发者，在课余时间探索前端、Node.js 全栈服务与边缘计算，构建博客、壁纸站、AI 生图、统一认证与云存储池等线上项目。">
     <meta name="twitter:image" content="https://yaoxi.wiki/avatar.webp">
 
     <link rel="canonical" href="https://yaoxi.wiki/">
@@ -49,10 +49,10 @@
     <link rel="preload" href="/assets/fonts/Inter-400-sub.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="icon" type="image/jpeg" href="/favicon.jpg">
     <link rel="stylesheet" href="style.css?v=11-portfolio">
-    
-    <!-- 配置主人专属的 Umami 流量统计 -->
+
+    <!-- Umami 流量统计 -->
     <script defer src="https://umami.yaoxi.cloud/script.js" data-website-id="8d2bc13d-c3e6-4109-8511-91d96f979d32"></script>
-    
+
     <script type="application/ld+json">
         {
             "@context": "https://schema.org",
@@ -62,7 +62,7 @@
                     "@id": "https://yaoxi.wiki/#website",
                     "url": "https://yaoxi.wiki/",
                     "name": "Yaoxi",
-                    "description": "瑶曦 Yaoxi 的个人主页，记录前端学习方向、项目链接与联系方式",
+                    "description": "瑶曦 Yaoxi 的个人主页，高一在读独立开发者的项目清单、技术实践与联系方式",
                     "publisher": {
                         "@type": "Person",
                         "name": "Yaoxi",
@@ -76,12 +76,13 @@
                     "@type": "ProfilePage",
                     "@id": "https://yaoxi.wiki/#profile",
                     "url": "https://yaoxi.wiki/",
-                    "name": "yaoxi | 瑶曦的个人主页",
+                    "name": "Yaoxi | 瑶曦的个人主页 - 高一独立开发者",
                     "about": {
                         "@type": "Person",
                         "name": "Yaoxi",
+                        "description": "高一在读独立开发者，专注于 Web 前端、Node.js 服务与边缘计算。",
                         "image": "https://yaoxi.wiki/avatar.webp",
-                        "jobTitle": "Frontend Learner & Self-taught Developer"
+                        "jobTitle": "High School Student & Independent Developer"
                     }
                 }
             ]
@@ -93,11 +94,11 @@
 
     <noscript>
         <div class="noscript-tip" role="alert">
-            <i class="ri-error-warning-line"></i> 本页面在启用 JavaScript 时体验最佳。请在浏览器设置中启用它喵。
+            <i class="ri-error-warning-line"></i> 启用 JavaScript 后可体验完整的多语言切换、主题调节与轮播交互。
         </div>
     </noscript>
 
-    <!-- 顶部导航栏 (Tencent 经典偏平字标导航) -->
+    <!-- 顶部导航栏 -->
     <header class="tencent-nav" id="mainHeader">
         <div class="nav-container">
             <a href="#intro" class="nav-brand" aria-label="瑶曦个人主页首页">
@@ -105,12 +106,12 @@
                 <span class="logo-tencent">YaoXi</span>
                 <span class="logo-chn">瑶曦</span>
             </a>
-            
+
             <nav class="nav-menu" id="navMenu">
                 <a href="#intro" class="nav-item active">简介</a>
                 <a href="#projects" class="nav-item">项目</a>
-                <a href="#pillars" class="nav-item">业务/技术</a>
-                <a href="#ssv" class="nav-item">社会价值</a>
+                <a href="#pillars" class="nav-item">技术方向</a>
+                <a href="#ssv" class="nav-item">理念</a>
                 <a href="#analytics-section" class="nav-item">统计</a>
                 <a href="#contact-section" class="nav-item">联系</a>
             </nav>
@@ -136,25 +137,25 @@
     </header>
 
     <main id="main-content" tabindex="-1">
-    <h1 class="sr-only">瑶曦 Yaoxi 的个人主页 - 前端学习与探索</h1>
+    <h1 class="sr-only">瑶曦 Yaoxi 的个人主页 - 高一独立开发者</h1>
     <section class="hero-carousel" id="intro" aria-label="瑶曦主页精选内容">
         <div class="carousel-container">
             <!-- Slide 1 -->
             <div class="carousel-slide active" aria-hidden="false">
                 <div class="slide-content">
                     <div class="slide-text">
-                        <h2 class="slide-title">瑶曦启动 2026 前端探索计划</h2>
-                        <p class="slide-desc">专注于 HTML5、CSS3 与 JavaScript 前端技术的学习与探索，用代码连接热爱与现实，追逐交互艺术的无限可能喵~</p>
+                        <h2 class="slide-title">你好，我是瑶曦</h2>
+                        <p class="slide-desc">一名高一在读的独立开发者，在课余时间持续学习前端、Node.js 服务与边缘计算，把想法做成真正能用的线上产品。</p>
                     </div>
                 </div>
             </div>
-            
+
             <!-- Slide 2 -->
             <div class="carousel-slide" aria-hidden="true">
                 <div class="slide-content">
                     <div class="slide-text">
-                        <h2 class="slide-title">致力于创造美观且实用的网页</h2>
-                        <p class="slide-desc">在高中繁忙的学业之余保持对计算机的热爱，在自学中沉淀技术，用优雅的设计与流畅的交互构筑纯粹的前端视界喵~</p>
+                        <h2 class="slide-title">从页面到服务，亲手搭建整套生态</h2>
+                        <p class="slide-desc">从博客、壁纸站、AI 生图台到统一认证与 R2 存储调度，用简洁的界面与稳定的工程实践串联日常创作与工具需求。</p>
                     </div>
                 </div>
             </div>
@@ -163,8 +164,8 @@
             <div class="carousel-slide" aria-hidden="true">
                 <div class="slide-content">
                     <div class="slide-text">
-                        <h2 class="slide-title">科技向善，探索开源的无限可能</h2>
-                        <p class="slide-desc">秉承“用户为本，科技向善”的学习初心，关注前端无障碍 (A11y) 体验，用干净、优美、包容的代码为所有人提供平等的交互窗口喵~</p>
+                        <h2 class="slide-title">保持好奇，做开放而可靠的作品</h2>
+                        <p class="slide-desc">坚持语义化结构、明暗主题适配与无障碍细节，在公开分享和持续迭代中记录成长轨迹。</p>
                     </div>
                 </div>
             </div>
@@ -207,43 +208,43 @@
 
     <!-- 主体内容 -->
     <div class="tencent-main">
-        
-        <!-- 1. 最新动态模块 (升级为 6 张卡片) -->
+
+        <!-- 1. 关于与近况模块 (6 张卡片) -->
         <section class="news-section">
             <div class="section-header">
-                <h2 class="section-title">最新动态</h2>
+                <h2 class="section-title">关于与近况</h2>
                 <div class="title-line"></div>
             </div>
 
             <div class="news-grid">
-                <!-- 卡片 1: 简介 -->
+                <!-- 卡片 1: 关于我 -->
                 <article class="news-card">
                     <div class="card-image-box">
-                        <picture><source srcset="/assets/img/avatar.avif" type="image/avif"><source srcset="/avatar.webp" type="image/webp"><img src="/avatar.webp"  alt="瑶曦头像" class="card-avatar-img"></picture>
+                        <picture><source srcset="/assets/img/avatar.avif" type="image/avif"><source srcset="/avatar.webp" type="image/webp"><img src="/avatar.webp" alt="瑶曦头像" class="card-avatar-img"></picture>
                     </div>
                     <div class="card-info-box">
-                        <span class="card-date">关于我 / 2026.07.04</span>
-                        <h3 class="card-news-title">你好，我是瑶曦 Yaoxi！</h3>
-                        <p class="card-excerpt">一名正在自学前端的高二学生。专注于现代 Web 页面重构与简单 UI 设计，在学业繁忙的间隙依然保持着对计算机技术与编程的纯粹热爱喵。</p>
-                        <a href="#intro" class="card-more-link" aria-label="了解详情：你好，我是瑶曦 Yaoxi！">了解详情 <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+                        <span class="card-date">关于我</span>
+                        <h3 class="card-news-title">高一在读，课余写代码</h3>
+                        <p class="card-excerpt">目前是一名高一学生，利用课余时间自学并实践 Web 前端重构、轻量全栈应用与自动化部署，保持对技术与设计的持续热情。</p>
+                        <a href="#projects" class="card-more-link" aria-label="浏览项目">浏览项目 <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
                     </div>
                 </article>
 
-                <!-- 卡片 2: 项目 -->
-                <article class="news-card" id="projects">
+                <!-- 卡片 2: 写作与记录 -->
+                <article class="news-card">
                     <div class="card-image-box">
                         <picture><source srcset="/assets/img/project_blog.avif" type="image/avif"><source srcset="/project_blog.webp" type="image/webp"><img src="/project_blog.webp" loading="lazy" decoding="async" alt="瑶曦博客系统" class="card-avatar-img"></picture>
                     </div>
                     <div class="card-info-box">
-                        <span class="card-date">个人项目 / 2026.07.04</span>
-                        <h3 class="card-news-title">生活分享与实践站：瑶曦博客</h3>
-                        <p class="card-excerpt">记录我的技术折腾经历、日常随笔与前端学习沉淀。点击下方链接即可跳转到我的个人博客网站，跟本喵一起探索更广阔的 Web 世界吧喵~</p>
+                        <span class="card-date">写作与记录</span>
+                        <h3 class="card-news-title">瑶曦博客 · 知识库与随笔</h3>
+                        <p class="card-excerpt">基于 Astro 5 定制的多内容集合博客，记录技术折腾、教程、小说、歌单、漫画与日常随笔。</p>
                         <a class="project-link" href="https://blog.yaoxi.wiki" target="_blank" rel="noopener noreferrer">
                             <span class="project-link-label">
-                                <strong>Blog 博客系统</strong>
+                                <strong>瑶曦博客</strong>
                                 <span>blog.yaoxi.wiki</span>
                             </span>
-                            <i class="ri-arrow-right-up-line"></i>
+                            <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
                         </a>
                     </div>
                 </article>
@@ -254,48 +255,48 @@
                         <picture><source srcset="/assets/img/tech_skills.avif" type="image/avif"><source srcset="/tech_skills.webp" type="image/webp"><img src="/tech_skills.webp" loading="lazy" decoding="async" alt="前端开发核心技能" class="card-avatar-img"></picture>
                     </div>
                     <div class="card-info-box">
-                        <span class="card-date">技术积累 / 2026.07.04</span>
-                        <h3 class="card-news-title">前端核心技能与技术栈</h3>
+                        <span class="card-date">技能与工具</span>
+                        <h3 class="card-news-title">常用技术栈与实践重心</h3>
                         <div class="skill-list">
                             <div class="skill-item">
-                                <div class="skill-meta"><span>HTML / CSS</span><span>45%</span></div>
-                                <div class="skill-track"><div class="skill-fill" style="--percent: 0%" data-percent="45%"></div></div>
+                                <div class="skill-meta"><span>HTML / CSS / UI</span><span>75%</span></div>
+                                <div class="skill-track"><div class="skill-fill" style="--percent: 0%" data-percent="75%"></div></div>
                             </div>
                             <div class="skill-item">
-                                <div class="skill-meta"><span>JavaScript</span><span>20%</span></div>
-                                <div class="skill-track"><div class="skill-fill" style="--percent: 0%" data-percent="20%"></div></div>
+                                <div class="skill-meta"><span>JavaScript / Node.js</span><span>65%</span></div>
+                                <div class="skill-track"><div class="skill-fill" style="--percent: 0%" data-percent="65%"></div></div>
                             </div>
                             <div class="skill-item">
-                                <div class="skill-meta"><span>UI Design</span><span>2%</span></div>
-                                <div class="skill-track"><div class="skill-fill" style="--percent: 0%" data-percent="2%"></div></div>
+                                <div class="skill-meta"><span>Cloudflare / Linux 运维</span><span>60%</span></div>
+                                <div class="skill-track"><div class="skill-fill" style="--percent: 0%" data-percent="60%"></div></div>
                             </div>
                         </div>
                     </div>
                 </article>
 
-                <!-- 卡片 4: 新增 (工程化) -->
+                <!-- 卡片 4: 工程实践 -->
                 <article class="news-card">
                     <div class="card-image-box">
                         <picture><source srcset="/assets/img/tech_engineering.avif" type="image/avif"><source srcset="/tech_engineering.webp" type="image/webp"><img src="/tech_engineering.webp" loading="lazy" decoding="async" alt="自动化部署与工程化" class="card-avatar-img"></picture>
                     </div>
                     <div class="card-info-box">
-                        <span class="card-date">工程化研究 / 2026.07.04</span>
-                        <h3 class="card-news-title">前端工程化与自动化部署</h3>
-                        <p class="card-excerpt">探索现代构建调优、Serverless 云函数、Git 自动化流。用高效的自动化工作流，构筑极速且极其稳定的前端研发与上线基石喵。</p>
-                        <a href="#pillars" class="card-more-link" aria-label="阅读大纲：前端工程化与自动化部署">阅读大纲 <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+                        <span class="card-date">工程实践</span>
+                        <h3 class="card-news-title">边缘加速与自动化交付</h3>
+                        <p class="card-excerpt">习惯使用 GitHub Actions 远端构建、Cloudflare Workers / EdgeOne 边缘加速以及零构建的轻量 Node.js 服务。</p>
+                        <a href="#pillars" class="card-more-link" aria-label="查看技术方向">查看技术方向 <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
                     </div>
                 </article>
 
-                <!-- 卡片 5: 新增 (设计体验) -->
+                <!-- 卡片 5: 设计体验 -->
                 <article class="news-card">
                     <div class="card-image-box">
                         <picture><source srcset="/assets/img/tech_design.avif" type="image/avif"><source srcset="/tech_design.webp" type="image/webp"><img src="/tech_design.webp" loading="lazy" decoding="async" alt="交互与界面设计" class="card-avatar-img"></picture>
                     </div>
                     <div class="card-info-box">
-                        <span class="card-date">设计美学 / 2026.07.04</span>
-                        <h3 class="card-news-title">人机交互与视觉色彩探索</h3>
-                        <p class="card-excerpt">学习扁平网格、平滑微动效与现代无框卡片视觉排版。用代码来重组设计语言，赋予静态页面以呼吸感，探索交互细节的精致之美呜喵。</p>
-                        <a href="#pillars" class="card-more-link" aria-label="查看详情：人机交互与视觉色彩探索">查看详情 <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+                        <span class="card-date">设计体验</span>
+                        <h3 class="card-news-title">清晰排版与无障碍细节</h3>
+                        <p class="card-excerpt">关注暖色主题系统、响应式网格、适度微动效与 WCAG 对比度适配，让页面在不同设备上都保持舒适易读。</p>
+                        <a href="#ssv" class="card-more-link" aria-label="了解设计理念">了解设计理念 <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
                     </div>
                 </article>
 
@@ -305,15 +306,15 @@
                         <picture><source srcset="/assets/img/tech_skills.avif" type="image/avif"><source srcset="/tech_skills.webp" type="image/webp"><img src="/tech_skills.webp" loading="lazy" decoding="async" alt="与我沟通交流" class="card-avatar-img" style="filter: hue-rotate(180deg) brightness(0.95);"></picture>
                     </div>
                     <div class="card-info-box">
-                        <span class="card-date">沟通交流 / 2026.07.04</span>
-                        <h3 class="card-news-title">沟通与技术交流渠道</h3>
-                        <p class="card-excerpt">欢迎各位开发者、同好及朋友前来交流学习心得！你可以点击下方按钮复制对应的联系方式，随时给本喵留言探讨问题喵呜！</p>
+                        <span class="card-date">联系与交流</span>
+                        <h3 class="card-news-title">欢迎交流与合作</h3>
+                        <p class="card-excerpt">无论是技术探讨、项目反馈还是交个朋友，都可以点击下方按钮复制联系方式，随时留言。</p>
                         <div class="social-links">
                             <button class="social-btn" type="button" data-contact-title="QQ" data-contact-value="3487445594" data-contact-icon="ri-qq-fill">
-                                <i class="ri-qq-fill"></i> QQ 联系
+                                <i class="ri-qq-fill" aria-hidden="true"></i> QQ 联系
                             </button>
                             <button class="social-btn" type="button" data-contact-title="Email" data-contact-value="yaoxiovo@gmail.com" data-contact-icon="ri-mail-send-fill">
-                                <i class="ri-mail-send-fill"></i> 电子邮箱
+                                <i class="ri-mail-send-fill" aria-hidden="true"></i> 电子邮箱
                             </button>
                         </div>
                     </div>
@@ -321,69 +322,218 @@
             </div>
         </section>
 
-        <!-- 2. 新增: 核心业务支柱与技术方向模块 (Pillars Section) -->
+        <!-- 2. 新增: 项目与线上服务矩阵 -->
+        <section class="projects-section" id="projects">
+            <div class="section-header">
+                <h2 class="section-title">项目与线上服务</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-card-head">
+                        <span class="project-category">内容站</span>
+                    </div>
+                    <h3 class="project-title">瑶曦博客（Yaoxi Blog）</h3>
+                    <p class="project-desc">基于 Astro 5、Svelte 5 与 React 19 深度定制的个人博客与知识库，覆盖文章、动态、小说、教程、歌单与漫画，并内置内容质量门禁与防伪校验。</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Astro 5</span>
+                        <span class="project-tag">Svelte 5</span>
+                        <span class="project-tag">Tailwind</span>
+                    </div>
+                    <a class="project-link" href="https://blog.yaoxi.wiki" target="_blank" rel="noopener noreferrer">
+                        <span class="project-link-label">
+                            <strong>访问站点</strong>
+                            <span>blog.yaoxi.wiki</span>
+                        </span>
+                        <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-card-head">
+                        <span class="project-category">图像平台</span>
+                    </div>
+                    <h3 class="project-title">LumiTape 壁纸站</h3>
+                    <p class="project-desc">高清壁纸浏览与原图分发站，支持单张与批量下载、在线裁剪、EdgeOne 边缘加速传输与 One Tap 统一登录。</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Next.js</span>
+                        <span class="project-tag">EdgeOne</span>
+                        <span class="project-tag">Nginx</span>
+                    </div>
+                    <a class="project-link" href="https://pic.yaoxi.wiki" target="_blank" rel="noopener noreferrer">
+                        <span class="project-link-label">
+                            <strong>访问站点</strong>
+                            <span>pic.yaoxi.wiki</span>
+                        </span>
+                        <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-card-head">
+                        <span class="project-category">AI 创作</span>
+                    </div>
+                    <h3 class="project-title">Yaoxi Imagine</h3>
+                    <p class="project-desc">基于 Node.js 22 原生 HTTP 与 SQLite 零构建搭建的 AI 生图网站，适配 OpenAI、Gemini 与 Imagen 多渠道，提供参考图生成、公开画廊与配额后台。</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Node.js 22</span>
+                        <span class="project-tag">SQLite</span>
+                        <span class="project-tag">AI</span>
+                    </div>
+                    <a class="project-link" href="https://image.yaoxi.wiki" target="_blank" rel="noopener noreferrer">
+                        <span class="project-link-label">
+                            <strong>访问站点</strong>
+                            <span>image.yaoxi.wiki</span>
+                        </span>
+                        <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-card-head">
+                        <span class="project-category">身份服务</span>
+                    </div>
+                    <h3 class="project-title">Yaoxi 统一认证中心</h3>
+                    <p class="project-desc">服务于 *.yaoxi.wiki 与 *.yaoxi.cloud 的统一 SSO 认证网关，支持 Passkey 通行密钥、One Tap 快捷登录与多应用权限管理。</p>
+                    <div class="project-tags">
+                        <span class="project-tag">SSO</span>
+                        <span class="project-tag">Passkey</span>
+                        <span class="project-tag">One Tap</span>
+                    </div>
+                    <a class="project-link" href="https://account.yaoxi.wiki" target="_blank" rel="noopener noreferrer">
+                        <span class="project-link-label">
+                            <strong>访问站点</strong>
+                            <span>account.yaoxi.wiki</span>
+                        </span>
+                        <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-card-head">
+                        <span class="project-category">云存储</span>
+                    </div>
+                    <h3 class="project-title">R2 统一存储池</h3>
+                    <p class="project-desc">多账号 Cloudflare R2 管理与虚拟存储池调度服务，提供 AES-256-GCM 凭据加密、9.9 GB 免费额度锁写保护、多账号串联调度与 MCP 接口。</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Fastify</span>
+                        <span class="project-tag">Cloudflare R2</span>
+                        <span class="project-tag">MCP</span>
+                    </div>
+                    <a class="project-link" href="https://r2.yaoxi.wiki/docs" target="_blank" rel="noopener noreferrer">
+                        <span class="project-link-label">
+                            <strong>查看文档</strong>
+                            <span>r2.yaoxi.wiki/docs</span>
+                        </span>
+                        <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-card-head">
+                        <span class="project-category">跨端工具</span>
+                    </div>
+                    <h3 class="project-title">Yaoxi Hub &amp; 视频下载器</h3>
+                    <p class="project-desc">零依赖抖音 / B 站源视频解析下载工具与 Yaoxi Hub 安卓客户端，覆盖 Android APK、Web、CLI 与 Cloudflare Workers，由 GitHub Actions 自动构建发布。</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Android</span>
+                        <span class="project-tag">Node.js</span>
+                        <span class="project-tag">Workers</span>
+                    </div>
+                    <a class="project-link" href="https://github.com/yaoxiovo/douyin-bilibili-downloader" target="_blank" rel="noopener noreferrer">
+                        <span class="project-link-label">
+                            <strong>查看仓库</strong>
+                            <span>github.com/yaoxiovo</span>
+                        </span>
+                        <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-card-head">
+                        <span class="project-category">数据分析</span>
+                    </div>
+                    <h3 class="project-title">Umami 站点统计</h3>
+                    <p class="project-desc">自建部署的 Umami 3 与 PostgreSQL 流量分析服务，无 Cookie 隐私友好追踪，为旗下多个站点提供实时访问监测。</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Umami 3</span>
+                        <span class="project-tag">PostgreSQL</span>
+                    </div>
+                    <a class="project-link" href="https://umami.yaoxi.wiki" target="_blank" rel="noopener noreferrer">
+                        <span class="project-link-label">
+                            <strong>访问站点</strong>
+                            <span>umami.yaoxi.wiki</span>
+                        </span>
+                        <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- 3. 技术方向模块 -->
         <section class="pillars-section" id="pillars">
             <div class="section-header">
-                <h2 class="section-title">业务 / 技术方向</h2>
+                <h2 class="section-title">技术方向</h2>
                 <div class="title-line"></div>
             </div>
 
             <div class="pillars-grid">
                 <div class="pillar-card">
-                    <div class="pillar-icon"><i class="ri-device-line"></i></div>
-                    <h3 class="pillar-title">交互与体验 (UI / UX)</h3>
-                    <p class="pillar-desc">致力于创造既美观又实用的网页界面。引入大厂扁平网格、线条极细拉伸与微光投影机制，给网页灌注极致流畅的过渡特效，在像素之间追求完美喵。</p>
+                    <div class="pillar-icon"><i class="ri-device-line" aria-hidden="true"></i></div>
+                    <h3 class="pillar-title">界面与体验 (Web UI)</h3>
+                    <p class="pillar-desc">注重清晰的信息层级、暖色主题与响应式布局，合理使用 Astro、Next.js 与原生 HTML/CSS，追求轻快且耐看的阅读与操作体验。</p>
                 </div>
                 <div class="pillar-card">
-                    <div class="pillar-icon"><i class="ri-braces-line"></i></div>
-                    <h3 class="pillar-title">逻辑与架构 (Engineering)</h3>
-                    <p class="pillar-desc">以现代 JS/TS 生态为驱动，编写高效且可复用性极强的页面组件。注重代码健壮性与可维护性，让自学的前端技能架构稳固如大厂体系呜喵。</p>
+                    <div class="pillar-icon"><i class="ri-braces-line" aria-hidden="true"></i></div>
+                    <h3 class="pillar-title">全栈与原生服务 (Full-Stack)</h3>
+                    <p class="pillar-desc">熟悉 Node.js 原生 HTTP、Fastify、SQLite 与 PostgreSQL，偏好低依赖、结构清晰的后端设计，覆盖 SSO 认证、对象存储调度与 AI 接口适配。</p>
                 </div>
                 <div class="pillar-card">
-                    <div class="pillar-icon"><i class="ri-cloud-windy-line"></i></div>
-                    <h3 class="pillar-title">云端与自动化 (Serverless)</h3>
-                    <p class="pillar-desc">将静态主页、博客系统与轻量化的 Serverless 云服务完美整合。运用自动化编译部署管道，享受秒级全球热部署与边缘加速带来的极致性能体验喵。</p>
+                    <div class="pillar-icon"><i class="ri-cloud-windy-line" aria-hidden="true"></i></div>
+                    <h3 class="pillar-title">边缘与运维自动化 (Edge &amp; Ops)</h3>
+                    <p class="pillar-desc">结合 Cloudflare Workers / R2、EdgeOne 加速、Nginx 反向代理与 GitHub Actions 远端 CI，让个人项目保持稳定分发与高效迭代。</p>
                 </div>
             </div>
         </section>
 
-        <!-- 3. 新增: 科技向善与社会价值模块 (SSV Section) -->
+        <!-- 4. 理念与坚持模块 -->
         <section class="ssv-section" id="ssv">
             <div class="section-header">
-                <h2 class="section-title">科技向善</h2>
+                <h2 class="section-title">开放与坚持</h2>
                 <div class="title-line"></div>
             </div>
 
             <div class="ssv-container">
                 <div class="ssv-left">
-                    <h3 class="ssv-heading">用户为本，探索技术与社会的完美交织</h3>
+                    <h3 class="ssv-heading">用扎实的小项目记录成长</h3>
                     <p class="ssv-text">
-                        作为一个自学前端的开发者，瑶曦始终坚信：编程的真正魅力不仅仅是写出炫酷的代码，更是能够通过技术来连接人心、传递正能量喵。
+                        作为一名高一在读的自学者，我更愿意通过解决真实需求来学习技术——从博客和壁纸分发，到统一登录、存储调度与小工具开发。
                     </p>
                     <p class="ssv-text">
-                        我们致力于在日常折腾和技术探索中，融入社会公益和可持续性价值的思考。无论是指引同行者的学习笔记，还是致力于提升每一位访客阅读体验的无障碍功能，我们都在一步一个脚印地去践行我们的愿景呜喵。
+                        比起追逐复杂概念，我更在意代码是否干净可维护、页面是否对所有人友好，以及分享的经验能否帮后来者少走弯路。
                     </p>
                 </div>
                 <div class="ssv-right">
                     <div class="ssv-card">
-                        <div class="ssv-card-icon"><i class="ri-book-open-line"></i></div>
+                        <div class="ssv-card-icon"><i class="ri-book-open-line" aria-hidden="true"></i></div>
                         <div class="ssv-card-info">
-                            <h4>教育共享与知识开放</h4>
-                            <p>向同是高中自学计算机的前端同行者无保留地公开和共享自己整理的几十万字学习记录与折腾日记，用开源共享缩短同龄人自学探索的弯路喵。</p>
+                            <h4>文档沉淀与知识分享</h4>
+                            <p>在博客与开源仓库中持续记录配置过程、排障笔记与架构设计，让每一次折腾都留下可复用的参考。</p>
                         </div>
                     </div>
                     <div class="ssv-card">
-                        <div class="ssv-card-icon"><i class="ri-user-heart-line"></i></div>
+                        <div class="ssv-card-icon"><i class="ri-user-heart-line" aria-hidden="true"></i></div>
                         <div class="ssv-card-info">
-                            <h4>网页无障碍与人道优化</h4>
-                            <p>遵循 WCAG 国际无障碍规范，在结构里做极致语义化重构，对屏幕阅读器及色障用户进行明暗对比度专门调校，消除技术的数字鸿沟喵。</p>
+                            <h4>无障碍与隐私友好</h4>
+                            <p>重视语义化标签、键盘焦点、明暗对比度与本地优先的数据策略，尽量减少不必要的数据采集。</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 4. 新增: 瑶曦大厂股票/探索关键业绩指标 (Key Statistics Section) -->
+        <!-- 5. 关键指标 -->
         <section class="stats-section">
             <div class="section-header">
                 <h2 class="section-title">关键指标</h2>
@@ -392,50 +542,50 @@
 
             <div class="stats-grid">
                 <div class="stats-box">
-                    <span class="stats-number">YAOXI.DEV</span>
-                    <span class="stats-label">探索股票代码 / Code</span>
+                    <span class="stats-number">高一</span>
+                    <span class="stats-label">当前就读年级 / Grade</span>
+                </div>
+                <div class="stats-box">
+                    <span class="stats-number">7+</span>
+                    <span class="stats-label">上线项目与服务 / Live Projects</span>
                 </div>
                 <div class="stats-box">
                     <span class="stats-number">1,200+</span>
-                    <span class="stats-label">代码总提交数 / Commits</span>
-                </div>
-                <div class="stats-box">
-                    <span class="stats-number">450+</span>
-                    <span class="stats-label">持续自学天数 / Study Days</span>
+                    <span class="stats-label">代码累计提交 / Commits</span>
                 </div>
                 <div class="stats-box">
                     <span class="stats-number">150+</span>
-                    <span class="stats-label">开源累积获赞 / GitHub Stars</span>
+                    <span class="stats-label">开源收获关注 / GitHub Stars</span>
                 </div>
             </div>
         </section>
 
-        <!-- 5. 网站数据大屏 (Umami 真实数据展示 - Mock看板 + API渲染) -->
+        <!-- 6. 网站统计 (Umami 真实数据展示) -->
         <section class="analytics-section" id="analytics-section">
             <div class="section-header">
                 <h2 class="section-title">网站统计</h2>
                 <div class="title-line"></div>
             </div>
-            
+
             <a href="https://umami.yaoxi.cloud/share/w6nUjtX9Tt5Gpr3D" target="_blank" rel="noopener noreferrer" class="analytics-card-link">
                 <div class="analytics-container-mock">
                     <div class="analytics-header">
                         <div class="analytics-status">
                             <span class="pulse-dot"></span>
-                            <span>数据大屏实时监测中 / Active</span>
+                            <span>Umami 实时数据监测中 / Active</span>
                         </div>
                         <div class="analytics-action-hint">
-                            点击进入完整大屏 <i class="ri-arrow-right-up-line"></i>
+                            查看完整统计面板 <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
                         </div>
                     </div>
                     <div class="analytics-body">
                         <div class="analytics-summary">
                             <div class="summary-item">
-                                <span class="summary-label">日均访客 (UV)</span>
+                                <span class="summary-label">近 30 天访客 (UV)</span>
                                 <span class="summary-value">120+</span>
                             </div>
                             <div class="summary-item">
-                                <span class="summary-label">累计浏览量 (PV)</span>
+                                <span class="summary-label">近 30 天浏览量 (PV)</span>
                                 <span class="summary-value">8,400+</span>
                             </div>
                             <div class="summary-item">
@@ -443,7 +593,7 @@
                                 <span class="summary-value">2m 45s</span>
                             </div>
                         </div>
-                        
+
                         <div class="analytics-chart-mock" aria-hidden="true">
                             <svg viewBox="0 0 800 200" class="chart-svg">
                                 <defs>
@@ -465,32 +615,32 @@
     </div>
     </main>
 
-    <!-- 6. 升级: 底部版权与多列大导航网络 (Rich Footer Links) -->
+    <!-- 底部导航与版权 -->
     <footer class="tencent-footer">
         <div class="footer-container">
             <div class="footer-links-grid">
                 <div class="footer-column">
-                    <h4 class="footer-col-title">探索频道</h4>
+                    <h4 class="footer-col-title">在线应用</h4>
                     <ul class="footer-col-links">
-                        <li><a href="javascript:void(0)" onclick="return false;" title="建设筹备中">HTML5 动画实验室</a></li>
-                        <li><a href="javascript:void(0)" onclick="return false;" title="建设筹备中">CSS3 3D特效馆</a></li>
-                        <li><a href="javascript:void(0)" onclick="return false;" title="建设筹备中">JavaScript 游乐园</a></li>
-                        <li><a href="javascript:void(0)" onclick="return false;" title="建设筹备中">PWA 离线存储实验</a></li>
+                        <li><a href="https://blog.yaoxi.wiki" target="_blank" rel="noopener noreferrer">瑶曦博客</a></li>
+                        <li><a href="https://pic.yaoxi.wiki" target="_blank" rel="noopener noreferrer">LumiTape 壁纸站</a></li>
+                        <li><a href="https://image.yaoxi.wiki" target="_blank" rel="noopener noreferrer">Yaoxi Imagine</a></li>
+                        <li><a href="https://account.yaoxi.wiki" target="_blank" rel="noopener noreferrer">统一认证中心</a></li>
                     </ul>
                 </div>
                 <div class="footer-column">
-                    <h4 class="footer-col-title">旗下站点</h4>
+                    <h4 class="footer-col-title">工具与基础设施</h4>
                     <ul class="footer-col-links">
-                        <li><a href="https://blog.yaoxi.wiki" target="_blank" rel="noopener noreferrer">瑶曦博客系统</a></li>
-                        <li><a href="javascript:void(0)" onclick="return false;" title="建设筹备中">数据开发工具箱</a></li>
-                        <li><a href="javascript:void(0)" onclick="return false;" title="建设筹备中">图片隐写与盲水印</a></li>
-                        <li><a href="https://umami.yaoxi.cloud/share/w6nUjtX9Tt5Gpr3D" target="_blank" rel="noopener noreferrer">Umami 流量仪表盘</a></li>
+                        <li><a href="https://r2.yaoxi.wiki/docs" target="_blank" rel="noopener noreferrer">R2 统一存储池</a></li>
+                        <li><a href="https://github.com/yaoxiovo/douyin-bilibili-downloader" target="_blank" rel="noopener noreferrer">Yaoxi Hub 与下载器</a></li>
+                        <li><a href="https://umami.yaoxi.wiki" target="_blank" rel="noopener noreferrer">Umami 站点统计</a></li>
                     </ul>
                 </div>
                 <div class="footer-column">
                     <h4 class="footer-col-title">友情链接</h4>
                     <ul class="footer-col-links">
                         <li><a href="https://xingyu.ink" target="_blank" rel="noopener noreferrer">星浴 (xingyu.ink)</a></li>
+                        <li><a href="https://yaoxi.wiki/mother/" target="_blank" rel="noopener noreferrer">特别页面 (mother)</a></li>
                     </ul>
                 </div>
                 <div class="footer-column">
@@ -498,23 +648,21 @@
                     <ul class="footer-col-links">
                         <li><a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noopener noreferrer">WCAG 无障碍规范</a></li>
                         <li><a href="#cookie-banner" id="triggerCookieSettings">Cookies 偏好设定</a></li>
-                        <li><a href="javascript:void(0)" onclick="return false;" title="建设筹备中">个人隐私保护政策</a></li>
-                        <li><a href="mailto:yaoxiovo@gmail.com?subject=%E5%AE%89%E5%85%A8%E6%BC%8F%E6%B8%9E%E4%B8%8A%E6%8A%A5">技术漏洞安全上报</a></li>
+                        <li><a href="mailto:yaoxiovo@gmail.com?subject=%E5%AE%89%E5%85%A8%E9%97%AE%E9%A2%98%E5%8F%8D%E9%A6%88">安全问题反馈</a></li>
                     </ul>
                 </div>
                 <div class="footer-column">
-                    <h4 class="footer-col-title">关注我 / Connect</h4>
+                    <h4 class="footer-col-title">关注与联系</h4>
                     <ul class="footer-col-links">
-                        <li><a href="https://github.com/yaoxiovo" target="_blank" rel="noopener noreferrer"><i class="ri-github-fill"></i> GitHub 仓库</a></li>
-                        <li><button type="button" class="trigger-qq"><i class="ri-qq-fill"></i> QQ 联系</button></li>
-                        <li><a href="mailto:yaoxiovo@gmail.com"><i class="ri-mail-send-fill"></i> 电子邮箱</a></li>
-                        <li><a href="javascript:void(0)" onclick="return false;" title="建设筹备中">开发者同盟论坛</a></li>
+                        <li><a href="https://github.com/yaoxiovo" target="_blank" rel="noopener noreferrer"><i class="ri-github-fill" aria-hidden="true"></i> GitHub 主页</a></li>
+                        <li><button type="button" class="trigger-qq"><i class="ri-qq-fill" aria-hidden="true"></i> QQ 联系</button></li>
+                        <li><a href="mailto:yaoxiovo@gmail.com"><i class="ri-mail-send-fill" aria-hidden="true"></i> 电子邮箱</a></li>
                     </ul>
                 </div>
             </div>
 
             <div class="footer-bottom">
-                <p class="copyright">&copy; 2026 Yaoxi. All Rights Reserved. 瑶曦网络科技版权所有</p>
+                <p class="copyright">© 2026 Yaoxi. All Rights Reserved.</p>
                 <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">桂ICP备2025055890号</a>
             </div>
         </div>
@@ -524,14 +672,14 @@
     <div id="cookie-banner" class="cookie-banner" role="status" aria-live="polite">
         <div class="cookie-container">
             <div class="cookie-content">
-                <h4 class="cookie-title">您的Cookies偏好</h4>
+                <h4 class="cookie-title">Cookies 偏好设置</h4>
                 <p class="cookie-desc">
-                    欢迎来到 yaoxi.wiki！我们希望使用分析型Cookies和类似技术（“Cookies”）来改善我们的网站。Cookies收集的信息不会识别您个人。有关我们使用的Cookies的类型以及您的偏好选项（包括如何更改您的偏好设置）的更多信息，请查看此处的 <a href="#cookie-banner" class="cookie-link">Cookies政策</a>。
+                    本站使用轻量分析统计来了解访问情况并持续改进体验，不会收集可识别个人身份的信息。你可以随时选择接受或拒绝。
                 </p>
             </div>
             <div class="cookie-actions">
-                <button class="cookie-btn btn-reject" id="btnRejectCookies">拒绝所有分析型Cookies</button>
-                <button class="cookie-btn btn-accept" id="btnAcceptCookies">接受所有分析型Cookies</button>
+                <button class="cookie-btn btn-reject" id="btnRejectCookies">拒绝统计</button>
+                <button class="cookie-btn btn-accept" id="btnAcceptCookies">接受统计</button>
             </div>
             <button class="cookie-close" id="btnCloseCookies" aria-label="关闭偏好设置">&times;</button>
         </div>
@@ -542,7 +690,7 @@
         <div class="modal-box">
             <div class="toast" id="copy-toast">已复制到剪贴板</div>
             <div class="modal-icon-wrapper">
-                <i id="modal-icon" class="ri-chat-smile-3-line"></i>
+                <i id="modal-icon" class="ri-chat-smile-3-line" aria-hidden="true"></i>
             </div>
             <h3 class="modal-title" id="modal-title">联系方式</h3>
             <p class="modal-desc">点击下方按钮即可复制</p>
@@ -558,10 +706,10 @@
     <div id="music-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="music-modal-title">
         <div class="modal-box">
             <div class="modal-icon-wrapper">
-                <i class="ri-music-2-line"></i>
+                <i class="ri-music-2-line" aria-hidden="true"></i>
             </div>
-            <h3 class="modal-title" id="music-modal-title">播放音乐</h3>
-            <p class="modal-desc">是否播放背景音乐？</p>
+            <h3 class="modal-title" id="music-modal-title">播放背景音乐</h3>
+            <p class="modal-desc">是否开启背景音乐伴读？</p>
 
             <div class="modal-checkbox-wrapper">
                 <input type="checkbox" id="music-remember">
@@ -569,7 +717,7 @@
             </div>
 
             <div class="modal-actions">
-                <button class="modal-btn btn-cancel" type="button" data-music-choice="deny">拒绝</button>
+                <button class="modal-btn btn-cancel" type="button" data-music-choice="deny">暂不</button>
                 <button class="modal-btn btn-copy" type="button" data-music-choice="play">播放</button>
             </div>
         </div>

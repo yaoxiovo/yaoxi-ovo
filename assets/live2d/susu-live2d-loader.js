@@ -9,8 +9,8 @@
     const DEFAULT_CONFIG = {
         enabled: true,
         modelJsonUrl: "/assets/live2d/susu/susu.model3.json",
-        // 可替换为自托管静态文件，例如 "/assets/live2d/sdk/live2dcubismcore.min.js"
-        cubismCoreUrl: "https://cubism.live2d.com/sdk-web/cubismcore/live2dcubismcore.min.js",
+        // 自托管静态文件
+        cubismCoreUrl: "/assets/live2d/sdk/live2dcubismcore.min.js",
         pixiUrl: "https://cdn.jsdelivr.net/npm/pixi.js@7.4.2/dist/pixi.min.js",
         pixiLive2dUrl: "https://cdn.jsdelivr.net/npm/pixi-live2d-display@0.4.0/dist/cubism4.min.js"
     };

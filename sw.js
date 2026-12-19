@@ -1,10 +1,10 @@
-const CACHE_NAME = "yaoxi-home-v20-susu-live2d";
+const CACHE_NAME = "yaoxi-home-v21-langcore-live2d";
 const SHELL_CACHE = [
   "/",
   "/index.html",
-  "/style.css?v=19-susu-live2d",
-  "/main.js?v=19-susu-live2d",
-  "/assets/live2d/susu-live2d-loader.js?v=4",
+  "/style.css?v=20-langcore-live2d",
+  "/main.js?v=20-langcore-live2d",
+  "/assets/live2d/susu-live2d-loader.js?v=5",
   "/assets/susu/mascot-happy-alpha.png",
   "/assets/susu/mascot-shy-alpha.png",
   "/assets/susu/mascot-sleepy-alpha.png",

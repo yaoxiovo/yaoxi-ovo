@@ -234,6 +234,7 @@
         // 涂山苏苏看板娘
         "唤回苏苏": { "zh-TW": "喚回蘇蘇", "en": "Show Susu" },
         "涂山苏苏看板娘": { "zh-TW": "塗山蘇蘇看板娘", "en": "Tushan Susu Mascot" },
+        "开启/关闭网页动捕": { "zh-TW": "開啟/關閉網頁動捕", "en": "Toggle webcam face tracking" },
         "和苏苏聊天": { "zh-TW": "和蘇蘇聊天", "en": "Talk to Susu" },
         "缩小或恢复看板娘": { "zh-TW": "縮小或恢復看板娘", "en": "Toggle compact size" },
         "隐藏看板娘": { "zh-TW": "隱藏看板娘", "en": "Hide mascot" }
@@ -1081,12 +1082,14 @@
         const mascot = document.getElementById("susu-mascot");
         const stage = document.getElementById("susu-stage");
         const live2dCanvas = document.getElementById("susu-live2d-canvas");
+        const mocapVideo = document.getElementById("susu-mocap-video");
         const sprite = document.getElementById("susu-sprite");
         const earLeft = document.getElementById("susu-ear-left");
         const earRight = document.getElementById("susu-ear-right");
         const bubble = document.getElementById("susu-bubble");
         const bubbleText = document.getElementById("susu-bubble-text");
         const fxLayer = document.getElementById("susu-fx-layer");
+        const mocapBtn = document.getElementById("susu-mocap-btn");
         const talkBtn = document.getElementById("susu-talk-btn");
         const miniBtn = document.getElementById("susu-mini-btn");
         const closeBtn = document.getElementById("susu-close-btn");
@@ -1320,11 +1323,55 @@
             mascot.hidden = isHidden;
             if (restoreBtn) restoreBtn.hidden = !isHidden;
             localStorage.setItem("susuMascotHidden", String(isHidden));
-            if (!isHidden) {
+            if (isHidden) {
+                window.SusuLive2DBridge?.stopMocap?.();
+            } else {
                 resetIdleTimer();
                 speakRandom();
             }
         }
+
+        const MOCAP_MSG = {
+            loading: {
+                "zh-CN": "正在加载本地面部动捕模型…",
+                "zh-TW": "正在載入本地面部動捕模型…",
+                "en": "Loading local face tracking model..."
+            },
+            active: {
+                "zh-CN": "网页动捕已开启！对着镜头动一动吧~",
+                "zh-TW": "網頁動捕已開啟！對著鏡頭動一動吧~",
+                "en": "Face tracking active! Move in front of your camera~"
+            },
+            idle: {
+                "zh-CN": "网页动捕已关闭，恢复鼠标凝视~",
+                "zh-TW": "網頁動捕已關閉，恢復滑鼠凝視~",
+                "en": "Face tracking stopped."
+            },
+            error: {
+                "zh-CN": "未能开启摄像头动捕，请检查浏览器权限。",
+                "zh-TW": "未能開啟攝影機動捕，請檢查瀏覽器權限。",
+                "en": "Camera access unavailable for face tracking."
+            }
+        };
+
+        window.SusuLive2DBridge?.onMocapChange?.((status) => {
+            if (mocapBtn) {
+                mocapBtn.classList.toggle("is-active", status === "active");
+                mocapBtn.classList.toggle("is-loading", status === "loading");
+                mocapBtn.setAttribute("aria-pressed", String(status === "active"));
+            }
+            const pool = MOCAP_MSG[status];
+            if (pool) {
+                const lang = document.documentElement.lang || "zh-CN";
+                showBubble(pool[lang] || pool["zh-CN"], 3600);
+            }
+        });
+
+        mocapBtn?.addEventListener("click", (event) => {
+            event.stopPropagation();
+            resetIdleTimer();
+            window.SusuLive2DBridge?.toggleMocap?.();
+        });
 
         miniBtn?.addEventListener("click", (event) => {
             event.stopPropagation();
@@ -1358,12 +1405,13 @@
         scheduleBlink();
         scheduleEarTwitch();
 
-        // 预留真实 Live2D Cubism Web SDK 接入入口（默认 enabled: false，待 moc3 就绪后启用）
+        // 挂载 LangCore WebGL2 Live2D 看板娘 + 本地网页动捕桥接器
         if (live2dCanvas && window.SusuLive2DBridge?.isEnabled?.()) {
             window.SusuLive2DBridge.mount({
                 mascot,
                 stage,
                 canvas: live2dCanvas,
+                video: mocapVideo,
                 onReady: () => window.SusuLive2DBridge.setState(currentState)
             });
         }

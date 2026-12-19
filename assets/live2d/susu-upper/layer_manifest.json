@@ -1,0 +1,1618 @@
+{
+  "character": "Tushan Susu (涂山苏苏 - 大头上身版)",
+  "skill": "nb3-live2d-studio (Misakago/langcore-live2d-studio)",
+  "canvasSize": [
+    864,
+    1152
+  ],
+  "aspectRatio": "3:4",
+  "eyeYRatio": 0.2907,
+  "layerCount": 46,
+  "namingConvention": "_R = character's right (viewer's left); _L = character's left (viewer's right); head_fin_R/L for organic fox ears",
+  "qaSummary": {
+    "restackMaeAll": 3.65,
+    "restackMaeCharacter": 12.49,
+    "silhouetteIoU": 0.9662,
+    "rearHairCheck": {
+      "status": "review",
+      "missing_before_insert": 0,
+      "face_box": [
+        465,
+        223,
+        166,
+        206
+      ],
+      "core_pixels": 20816,
+      "missing_pixels": 0,
+      "behind_jaw_luma": 114.0,
+      "nearby_luma": 125.0,
+      "luma_delta": -11.0
+    },
+    "nativeAlphaAll": true,
+    "alphaDustTotal": 0
+  },
+  "registrationLog": {
+    "back_hair": {
+      "status": "few_matches",
+      "inliers": 6
+    },
+    "body_inner": {
+      "status": "direct_canvas_lock"
+    },
+    "jacket_torso": {
+      "status": "warped",
+      "scale": 0.9957,
+      "dx": 3.08,
+      "dy": 2.5,
+      "inliers": 28
+    },
+    "arm_R": {
+      "status": "few_matches",
+      "inliers": 11
+    },
+    "arm_L": {
+      "status": "aligned",
+      "scale": 0.9998,
+      "dx": 1.02,
+      "dy": -0.96,
+      "inliers": 16
+    },
+    "hands": {
+      "status": "direct_canvas_lock"
+    },
+    "prop_lollipop": {
+      "status": "warped",
+      "scale": 0.9939,
+      "dx": 2.52,
+      "dy": 3.78,
+      "inliers": 17
+    },
+    "fox_ears": {
+      "status": "few_matches",
+      "inliers": 3
+    },
+    "ahoge": {
+      "status": "direct_canvas_lock"
+    },
+    "neck_shadow": {
+      "status": "direct_canvas_lock"
+    },
+    "face_base": {
+      "status": "direct_head_box"
+    },
+    "hair_bangs": {
+      "status": "aligned",
+      "scale": 1.0001,
+      "dx": 0.46,
+      "dy": 0.45,
+      "inliers": 16
+    },
+    "hair_side_R": {
+      "status": "few_matches",
+      "inliers": 2
+    },
+    "hair_side_L": {
+      "status": "warped",
+      "scale": 0.9948,
+      "dx": 5.57,
+      "dy": 1.12,
+      "inliers": 15
+    },
+    "brows": {
+      "status": "direct_head_box"
+    },
+    "mouth_cavity": {
+      "status": "direct_head_box"
+    },
+    "mouth_lip_nose": {
+      "status": "direct_head_box"
+    },
+    "mouth_closed": {
+      "status": "direct_head_box"
+    },
+    "mouth_teeth": {
+      "status": "direct_head_box"
+    },
+    "mouth_tongue": {
+      "status": "direct_head_box"
+    },
+    "mouth_pout": {
+      "status": "direct_head_box"
+    },
+    "eyes_closed": {
+      "status": "direct_head_box"
+    },
+    "eye_sclera": {
+      "status": "direct_eye_box"
+    },
+    "eye_iris": {
+      "status": "direct_eye_box"
+    },
+    "eye_pupil": {
+      "status": "direct_eye_box"
+    },
+    "eye_highlights": {
+      "status": "direct_eye_box"
+    },
+    "eye_lashes_upper": {
+      "status": "direct_eye_box"
+    },
+    "eye_lashes_lower_crease": {
+      "status": "direct_eye_box"
+    }
+  },
+  "layers": [
+    {
+      "zIndex": 0,
+      "id": "back_hair",
+      "group": "hair",
+      "fullCanvasFile": "parts_full/00_back_hair.png",
+      "croppedRigFile": "parts/back_hair.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 28,
+        "y": 177,
+        "w": 635,
+        "h": 629
+      },
+      "pivot": [
+        345.5,
+        271.4
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        16,
+        14
+      ],
+      "opaquePixels": 132738,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Solid shadowed inner rear hair behind entire face + full ponytail with teal tie"
+    },
+    {
+      "zIndex": 1,
+      "id": "body_inner",
+      "group": "body",
+      "fullCanvasFile": "parts_full/01_body_inner.png",
+      "croppedRigFile": "parts/body_inner.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 394,
+        "y": 287,
+        "w": 215,
+        "h": 278
+      },
+      "pivot": [
+        501.5,
+        426.0
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        16,
+        36
+      ],
+      "opaquePixels": 29051,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Neck extended +24px under jaw + inner white collar/chest completed"
+    },
+    {
+      "zIndex": 2,
+      "id": "neck_shadow",
+      "group": "body",
+      "fullCanvasFile": "parts_full/02_neck_shadow.png",
+      "croppedRigFile": "parts/neck_shadow.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 485,
+        "y": 399,
+        "w": 52,
+        "h": 52
+      },
+      "pivot": [
+        511.0,
+        425.0
+      ],
+      "clipBy": "body_inner",
+      "defaultVisible": true,
+      "mesh": [
+        6,
+        4
+      ],
+      "opaquePixels": 817,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Soft jaw cast shadow clipped onto body_inner via Stencil"
+    },
+    {
+      "zIndex": 3,
+      "id": "jacket_torso",
+      "group": "body",
+      "fullCanvasFile": "parts_full/03_jacket_torso.png",
+      "croppedRigFile": "parts/jacket_torso.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 372,
+        "y": 404,
+        "w": 295,
+        "h": 378
+      },
+      "pivot": [
+        519.5,
+        593.0
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        14,
+        12
+      ],
+      "opaquePixels": 62496,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Pink ancient vest + patterned waist obi/cords completed behind folded sleeves/lollipop"
+    },
+    {
+      "zIndex": 4,
+      "id": "arm_L",
+      "group": "body",
+      "fullCanvasFile": "parts_full/04_arm_L.png",
+      "croppedRigFile": "parts/arm_L.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 527,
+        "y": 430,
+        "w": 325,
+        "h": 345
+      },
+      "pivot": [
+        689.5,
+        492.1
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        10,
+        14
+      ],
+      "opaquePixels": 60338,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-right puffy white sleeve overlapping vest edge; shoulder cap completed"
+    },
+    {
+      "zIndex": 5,
+      "id": "hand_R",
+      "group": "body",
+      "fullCanvasFile": "parts_full/05_hand_R.png",
+      "croppedRigFile": "parts/hand_R.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 459,
+        "y": 452,
+        "w": 102,
+        "h": 164
+      },
+      "pivot": [
+        510.0,
+        534.0
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        6,
+        6
+      ],
+      "opaquePixels": 5833,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Character right hand (viewer-left) tucked behind front sleeve/candies"
+    },
+    {
+      "zIndex": 6,
+      "id": "prop_lollipop",
+      "group": "accessory",
+      "fullCanvasFile": "parts_full/06_prop_lollipop.png",
+      "croppedRigFile": "parts/prop_lollipop.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 469,
+        "y": 419,
+        "w": 155,
+        "h": 202
+      },
+      "pivot": [
+        546.5,
+        520.0
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        8,
+        8
+      ],
+      "opaquePixels": 8962,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Rainbow spiral lollipop + chest candies separated for independent sway"
+    },
+    {
+      "zIndex": 7,
+      "id": "arm_R",
+      "group": "body",
+      "fullCanvasFile": "parts_full/07_arm_R.png",
+      "croppedRigFile": "parts/arm_R.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 178,
+        "y": 424,
+        "w": 378,
+        "h": 358
+      },
+      "pivot": [
+        367.0,
+        488.4
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        10,
+        14
+      ],
+      "opaquePixels": 78364,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-left puffy white sleeve sweeping in front of torso/obi; shoulder cap completed"
+    },
+    {
+      "zIndex": 8,
+      "id": "hand_L",
+      "group": "body",
+      "fullCanvasFile": "parts_full/08_hand_L.png",
+      "croppedRigFile": "parts/hand_L.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 557,
+        "y": 454,
+        "w": 78,
+        "h": 165
+      },
+      "pivot": [
+        596.0,
+        536.5
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        6,
+        6
+      ],
+      "opaquePixels": 6012,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Character left hand (viewer-right) gripping lollipop stick in front"
+    },
+    {
+      "zIndex": 9,
+      "id": "head_fin_R",
+      "group": "accessory",
+      "fullCanvasFile": "parts_full/09_head_fin_R.png",
+      "croppedRigFile": "parts/head_fin_R.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 283,
+        "y": 233,
+        "w": 208,
+        "h": 114
+      },
+      "pivot": [
+        387.0,
+        290.0
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        6,
+        6
+      ],
+      "opaquePixels": 11159,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-left organic fox ear (head_fin_R avoids cyber LED cyan tint); root extended"
+    },
+    {
+      "zIndex": 10,
+      "id": "head_fin_L",
+      "group": "accessory",
+      "fullCanvasFile": "parts_full/10_head_fin_L.png",
+      "croppedRigFile": "parts/head_fin_L.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 610,
+        "y": 272,
+        "w": 140,
+        "h": 119
+      },
+      "pivot": [
+        680.0,
+        331.5
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        6,
+        6
+      ],
+      "opaquePixels": 6418,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-right organic fox ear (head_fin_L avoids cyber LED cyan tint); root extended"
+    },
+    {
+      "zIndex": 11,
+      "id": "face_base",
+      "group": "head",
+      "fullCanvasFile": "parts_full/11_face_base.png",
+      "croppedRigFile": "parts/face_base.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 462,
+        "y": 221,
+        "w": 171,
+        "h": 210
+      },
+      "pivot": [
+        547.5,
+        326.0
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        14,
+        14
+      ],
+      "opaquePixels": 26482,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Clean featureless face skin base; forehead, eye sockets & mouth area inpainted"
+    },
+    {
+      "zIndex": 12,
+      "id": "blush",
+      "group": "face",
+      "fullCanvasFile": "parts_full/12_blush.png",
+      "croppedRigFile": "parts/blush.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 468,
+        "y": 348,
+        "w": 143,
+        "h": 63
+      },
+      "pivot": [
+        539.5,
+        379.5
+      ],
+      "clipBy": "face_base",
+      "defaultVisible": true,
+      "mesh": [
+        6,
+        4
+      ],
+      "opaquePixels": 0,
+      "alphaMin": 0,
+      "alphaMax": 91,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Independent soft pink cheek blush overlay clipped to face_base"
+    },
+    {
+      "zIndex": 13,
+      "id": "bangs_shadow",
+      "group": "hair",
+      "fullCanvasFile": "parts_full/13_bangs_shadow.png",
+      "croppedRigFile": "parts/bangs_shadow.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 463,
+        "y": 221,
+        "w": 170,
+        "h": 163
+      },
+      "pivot": [
+        548.0,
+        302.5
+      ],
+      "clipBy": "face_base",
+      "defaultVisible": true,
+      "mesh": [
+        8,
+        6
+      ],
+      "opaquePixels": 0,
+      "alphaMin": 0,
+      "alphaMax": 61,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Independent soft bangs forehead cast shadow clipped to face_base"
+    },
+    {
+      "zIndex": 14,
+      "id": "nose",
+      "group": "face",
+      "fullCanvasFile": "parts_full/14_nose.png",
+      "croppedRigFile": "parts/nose.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 564,
+        "y": 363,
+        "w": 7,
+        "h": 11
+      },
+      "pivot": [
+        567.5,
+        368.5
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        2,
+        2
+      ],
+      "opaquePixels": 7,
+      "alphaMin": 0,
+      "alphaMax": 205,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Independent nose stroke with high positive X parallax"
+    },
+    {
+      "zIndex": 15,
+      "id": "eye_R_sclera",
+      "group": "face",
+      "fullCanvasFile": "parts_full/15_eye_R_sclera.png",
+      "croppedRigFile": "parts/eye_R_sclera.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 486,
+        "y": 305,
+        "w": 51,
+        "h": 45
+      },
+      "pivot": [
+        511.5,
+        327.5
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        8,
+        4
+      ],
+      "opaquePixels": 1401,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-left complete white sclera (Stencil mask, 0 pinholes)"
+    },
+    {
+      "zIndex": 16,
+      "id": "eye_L_sclera",
+      "group": "face",
+      "fullCanvasFile": "parts_full/16_eye_L_sclera.png",
+      "croppedRigFile": "parts/eye_L_sclera.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 576,
+        "y": 330,
+        "w": 35,
+        "h": 42
+      },
+      "pivot": [
+        593.5,
+        351.0
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        8,
+        4
+      ],
+      "opaquePixels": 856,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-right complete white sclera (Stencil mask, 0 pinholes)"
+    },
+    {
+      "zIndex": 17,
+      "id": "eye_R_iris",
+      "group": "face",
+      "fullCanvasFile": "parts_full/17_eye_R_iris.png",
+      "croppedRigFile": "parts/eye_R_iris.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 490,
+        "y": 304,
+        "w": 38,
+        "h": 46
+      },
+      "pivot": [
+        509.0,
+        327.0
+      ],
+      "clipBy": "eye_R_sclera",
+      "defaultVisible": true,
+      "mesh": [
+        6,
+        6
+      ],
+      "opaquePixels": 1058,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-left complete round emerald iris disc (highlights/pupil removed)"
+    },
+    {
+      "zIndex": 18,
+      "id": "eye_L_iris",
+      "group": "face",
+      "fullCanvasFile": "parts_full/18_eye_L_iris.png",
+      "croppedRigFile": "parts/eye_L_iris.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 578,
+        "y": 329,
+        "w": 28,
+        "h": 43
+      },
+      "pivot": [
+        592.0,
+        350.5
+      ],
+      "clipBy": "eye_L_sclera",
+      "defaultVisible": true,
+      "mesh": [
+        6,
+        6
+      ],
+      "opaquePixels": 634,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-right complete round emerald iris disc (highlights/pupil removed)"
+    },
+    {
+      "zIndex": 19,
+      "id": "eye_R_pupil",
+      "group": "face",
+      "fullCanvasFile": "parts_full/19_eye_R_pupil.png",
+      "croppedRigFile": "parts/eye_R_pupil.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 504,
+        "y": 321,
+        "w": 11,
+        "h": 15
+      },
+      "pivot": [
+        509.5,
+        328.5
+      ],
+      "clipBy": "eye_R_sclera",
+      "defaultVisible": true,
+      "mesh": [
+        4,
+        4
+      ],
+      "opaquePixels": 39,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-left dark oval pupil center for independent gaze/dilation"
+    },
+    {
+      "zIndex": 20,
+      "id": "eye_L_pupil",
+      "group": "face",
+      "fullCanvasFile": "parts_full/20_eye_L_pupil.png",
+      "croppedRigFile": "parts/eye_L_pupil.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 586,
+        "y": 345,
+        "w": 11,
+        "h": 14
+      },
+      "pivot": [
+        591.5,
+        352.0
+      ],
+      "clipBy": "eye_L_sclera",
+      "defaultVisible": true,
+      "mesh": [
+        4,
+        4
+      ],
+      "opaquePixels": 34,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-right dark oval pupil center for independent gaze/dilation"
+    },
+    {
+      "zIndex": 21,
+      "id": "eye_R_highlight_main",
+      "group": "face",
+      "fullCanvasFile": "parts_full/21_eye_R_highlight_main.png",
+      "croppedRigFile": "parts/eye_R_highlight_main.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 513,
+        "y": 310,
+        "w": 14,
+        "h": 18
+      },
+      "pivot": [
+        520.0,
+        319.0
+      ],
+      "clipBy": "eye_R_sclera",
+      "defaultVisible": true,
+      "mesh": [
+        4,
+        4
+      ],
+      "opaquePixels": 81,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-left main glossy eye highlight for Eye Jelly bounce"
+    },
+    {
+      "zIndex": 22,
+      "id": "eye_L_highlight_main",
+      "group": "face",
+      "fullCanvasFile": "parts_full/22_eye_L_highlight_main.png",
+      "croppedRigFile": "parts/eye_L_highlight_main.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 594,
+        "y": 335,
+        "w": 12,
+        "h": 15
+      },
+      "pivot": [
+        600.0,
+        342.5
+      ],
+      "clipBy": "eye_L_sclera",
+      "defaultVisible": true,
+      "mesh": [
+        4,
+        4
+      ],
+      "opaquePixels": 48,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-right main glossy eye highlight for Eye Jelly bounce"
+    },
+    {
+      "zIndex": 23,
+      "id": "eye_R_highlight_sub",
+      "group": "face",
+      "fullCanvasFile": "parts_full/23_eye_R_highlight_sub.png",
+      "croppedRigFile": "parts/eye_R_highlight_sub.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 512,
+        "y": 335,
+        "w": 8,
+        "h": 9
+      },
+      "pivot": [
+        516.0,
+        339.5
+      ],
+      "clipBy": "eye_R_sclera",
+      "defaultVisible": true,
+      "mesh": [
+        4,
+        4
+      ],
+      "opaquePixels": 9,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-left secondary eye highlight dot"
+    },
+    {
+      "zIndex": 24,
+      "id": "eye_L_highlight_sub",
+      "group": "face",
+      "fullCanvasFile": "parts_full/24_eye_L_highlight_sub.png",
+      "croppedRigFile": "parts/eye_L_highlight_sub.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 590,
+        "y": 358,
+        "w": 8,
+        "h": 8
+      },
+      "pivot": [
+        594.0,
+        362.0
+      ],
+      "clipBy": "eye_L_sclera",
+      "defaultVisible": true,
+      "mesh": [
+        4,
+        4
+      ],
+      "opaquePixels": 4,
+      "alphaMin": 0,
+      "alphaMax": 253,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-right secondary eye highlight dot"
+    },
+    {
+      "zIndex": 25,
+      "id": "eye_R_lashes_lower",
+      "group": "face",
+      "fullCanvasFile": "parts_full/25_eye_R_lashes_lower.png",
+      "croppedRigFile": "parts/eye_R_lashes_lower.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 490,
+        "y": 341,
+        "w": 34,
+        "h": 10
+      },
+      "pivot": [
+        507.0,
+        346.0
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        6,
+        2
+      ],
+      "opaquePixels": 14,
+      "alphaMin": 0,
+      "alphaMax": 233,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-left lower eyelash rim"
+    },
+    {
+      "zIndex": 26,
+      "id": "eye_L_lashes_lower",
+      "group": "face",
+      "fullCanvasFile": "parts_full/26_eye_L_lashes_lower.png",
+      "croppedRigFile": "parts/eye_L_lashes_lower.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 577,
+        "y": 361,
+        "w": 23,
+        "h": 14
+      },
+      "pivot": [
+        588.5,
+        368.0
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        6,
+        2
+      ],
+      "opaquePixels": 11,
+      "alphaMin": 0,
+      "alphaMax": 204,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-right lower eyelash rim"
+    },
+    {
+      "zIndex": 27,
+      "id": "eye_R_lashes_upper",
+      "group": "face",
+      "fullCanvasFile": "parts_full/27_eye_R_lashes_upper.png",
+      "croppedRigFile": "parts/eye_R_lashes_upper.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 477,
+        "y": 301,
+        "w": 60,
+        "h": 38
+      },
+      "pivot": [
+        507.0,
+        320.0
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        8,
+        4
+      ],
+      "opaquePixels": 326,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-left thick upper eyelash arch completed under bangs"
+    },
+    {
+      "zIndex": 28,
+      "id": "eye_L_lashes_upper",
+      "group": "face",
+      "fullCanvasFile": "parts_full/28_eye_L_lashes_upper.png",
+      "croppedRigFile": "parts/eye_L_lashes_upper.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 533,
+        "y": 311,
+        "w": 88,
+        "h": 55
+      },
+      "pivot": [
+        577.0,
+        338.5
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        8,
+        4
+      ],
+      "opaquePixels": 223,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-right thick upper eyelash arch completed under bangs"
+    },
+    {
+      "zIndex": 29,
+      "id": "eye_R_crease",
+      "group": "face",
+      "fullCanvasFile": "parts_full/29_eye_R_crease.png",
+      "croppedRigFile": "parts/eye_R_crease.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 506,
+        "y": 295,
+        "w": 31,
+        "h": 12
+      },
+      "pivot": [
+        521.5,
+        301.0
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        6,
+        2
+      ],
+      "opaquePixels": 16,
+      "alphaMin": 0,
+      "alphaMax": 222,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-left double eyelid crease"
+    },
+    {
+      "zIndex": 30,
+      "id": "eye_L_crease",
+      "group": "face",
+      "fullCanvasFile": "parts_full/30_eye_L_crease.png",
+      "croppedRigFile": "parts/eye_L_crease.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 584,
+        "y": 320,
+        "w": 26,
+        "h": 11
+      },
+      "pivot": [
+        597.0,
+        325.5
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        6,
+        2
+      ],
+      "opaquePixels": 11,
+      "alphaMin": 0,
+      "alphaMax": 178,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-right double eyelid crease"
+    },
+    {
+      "zIndex": 31,
+      "id": "eye_R_closed",
+      "group": "face",
+      "fullCanvasFile": "parts_full/31_eye_R_closed.png",
+      "croppedRigFile": "parts/eye_R_closed.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 480,
+        "y": 301,
+        "w": 57,
+        "h": 37
+      },
+      "pivot": [
+        508.5,
+        319.5
+      ],
+      "clipBy": null,
+      "defaultVisible": false,
+      "mesh": [
+        8,
+        4
+      ],
+      "opaquePixels": 319,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-left closed/happy curved eyelid for blink/smile"
+    },
+    {
+      "zIndex": 32,
+      "id": "eye_L_closed",
+      "group": "face",
+      "fullCanvasFile": "parts_full/32_eye_L_closed.png",
+      "croppedRigFile": "parts/eye_L_closed.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 533,
+        "y": 311,
+        "w": 86,
+        "h": 55
+      },
+      "pivot": [
+        576.0,
+        338.5
+      ],
+      "clipBy": null,
+      "defaultVisible": false,
+      "mesh": [
+        8,
+        4
+      ],
+      "opaquePixels": 225,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-right closed/happy curved eyelid for blink/smile"
+    },
+    {
+      "zIndex": 33,
+      "id": "mouth_cavity",
+      "group": "face",
+      "fullCanvasFile": "parts_full/33_mouth_cavity.png",
+      "croppedRigFile": "parts/mouth_cavity.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 523,
+        "y": 378,
+        "w": 40,
+        "h": 30
+      },
+      "pivot": [
+        543.0,
+        393.0
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        8,
+        6
+      ],
+      "opaquePixels": 634,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Solid dusty-rose open mouth interior (Stencil mask)"
+    },
+    {
+      "zIndex": 34,
+      "id": "mouth_tongue",
+      "group": "face",
+      "fullCanvasFile": "parts_full/34_mouth_tongue.png",
+      "croppedRigFile": "parts/mouth_tongue.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 523,
+        "y": 378,
+        "w": 40,
+        "h": 38
+      },
+      "pivot": [
+        543.0,
+        397.0
+      ],
+      "clipBy": "mouth_cavity",
+      "defaultVisible": true,
+      "mesh": [
+        6,
+        4
+      ],
+      "opaquePixels": 828,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Rounded pink tongue extended for Stencil clipping"
+    },
+    {
+      "zIndex": 35,
+      "id": "mouth_teeth",
+      "group": "face",
+      "fullCanvasFile": "parts_full/35_mouth_teeth.png",
+      "croppedRigFile": "parts/mouth_teeth.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 529,
+        "y": 378,
+        "w": 32,
+        "h": 16
+      },
+      "pivot": [
+        545.0,
+        386.0
+      ],
+      "clipBy": "mouth_cavity",
+      "defaultVisible": true,
+      "mesh": [
+        6,
+        2
+      ],
+      "opaquePixels": 127,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Clean white upper teeth band extended for Stencil clipping"
+    },
+    {
+      "zIndex": 36,
+      "id": "mouth_lip_open",
+      "group": "face",
+      "fullCanvasFile": "parts_full/36_mouth_lip_open.png",
+      "croppedRigFile": "parts/mouth_lip_open.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 523,
+        "y": 378,
+        "w": 40,
+        "h": 29
+      },
+      "pivot": [
+        543.0,
+        392.5
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        8,
+        6
+      ],
+      "opaquePixels": 56,
+      "alphaMin": 0,
+      "alphaMax": 218,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Open mouth lip outline (transparent interior)"
+    },
+    {
+      "zIndex": 37,
+      "id": "mouth_pout",
+      "group": "face",
+      "fullCanvasFile": "parts_full/37_mouth_pout.png",
+      "croppedRigFile": "parts/mouth_pout.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 534,
+        "y": 383,
+        "w": 21,
+        "h": 22
+      },
+      "pivot": [
+        544.5,
+        394.0
+      ],
+      "clipBy": null,
+      "defaultVisible": false,
+      "mesh": [
+        6,
+        4
+      ],
+      "opaquePixels": 217,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Alternate rounded 'oo' pout mouth state"
+    },
+    {
+      "zIndex": 38,
+      "id": "mouth_closed",
+      "group": "face",
+      "fullCanvasFile": "parts_full/38_mouth_closed.png",
+      "croppedRigFile": "parts/mouth_closed.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 525,
+        "y": 380,
+        "w": 38,
+        "h": 16
+      },
+      "pivot": [
+        544.0,
+        388.0
+      ],
+      "clipBy": null,
+      "defaultVisible": false,
+      "mesh": [
+        8,
+        4
+      ],
+      "opaquePixels": 16,
+      "alphaMin": 0,
+      "alphaMax": 250,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Alternate closed smile line state"
+    },
+    {
+      "zIndex": 39,
+      "id": "brow_R",
+      "group": "face",
+      "fullCanvasFile": "parts_full/39_brow_R.png",
+      "croppedRigFile": "parts/brow_R.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 483,
+        "y": 281,
+        "w": 54,
+        "h": 15
+      },
+      "pivot": [
+        510.0,
+        288.5
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        8,
+        2
+      ],
+      "opaquePixels": 132,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-left eyebrow completed under bangs"
+    },
+    {
+      "zIndex": 40,
+      "id": "brow_L",
+      "group": "face",
+      "fullCanvasFile": "parts_full/40_brow_L.png",
+      "croppedRigFile": "parts/brow_L.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 533,
+        "y": 283,
+        "w": 95,
+        "h": 53
+      },
+      "pivot": [
+        580.5,
+        309.5
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        8,
+        2
+      ],
+      "opaquePixels": 145,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-right eyebrow completed under bangs"
+    },
+    {
+      "zIndex": 41,
+      "id": "hair_side_R",
+      "group": "hair",
+      "fullCanvasFile": "parts_full/41_hair_side_R.png",
+      "croppedRigFile": "parts/hair_side_R.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 428,
+        "y": 196,
+        "w": 119,
+        "h": 232
+      },
+      "pivot": [
+        487.5,
+        230.8
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        10,
+        14
+      ],
+      "opaquePixels": 12100,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-left framing side lock; root extended under bangs"
+    },
+    {
+      "zIndex": 42,
+      "id": "hair_side_L",
+      "group": "hair",
+      "fullCanvasFile": "parts_full/42_hair_side_L.png",
+      "croppedRigFile": "parts/hair_side_L.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 571,
+        "y": 192,
+        "w": 107,
+        "h": 278
+      },
+      "pivot": [
+        624.5,
+        233.7
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        10,
+        14
+      ],
+      "opaquePixels": 11616,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Viewer-right framing side lock; root extended under bangs"
+    },
+    {
+      "zIndex": 43,
+      "id": "hair_bangs",
+      "group": "hair",
+      "fullCanvasFile": "parts_full/43_hair_bangs.png",
+      "croppedRigFile": "parts/hair_bangs.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 426,
+        "y": 178,
+        "w": 238,
+        "h": 197
+      },
+      "pivot": [
+        545.0,
+        207.6
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        14,
+        12
+      ],
+      "opaquePixels": 25052,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Front golden bangs + crown hair"
+    },
+    {
+      "zIndex": 44,
+      "id": "hair_highlight",
+      "group": "hair",
+      "fullCanvasFile": "parts_full/44_hair_highlight.png",
+      "croppedRigFile": "parts/hair_highlight.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 446,
+        "y": 181,
+        "w": 216,
+        "h": 138
+      },
+      "pivot": [
+        554.0,
+        250.0
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        10,
+        6
+      ],
+      "opaquePixels": 1448,
+      "alphaMin": 0,
+      "alphaMax": 220,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Independent glossy crown hair highlight ring"
+    },
+    {
+      "zIndex": 45,
+      "id": "ahoge",
+      "group": "hair",
+      "fullCanvasFile": "parts_full/45_ahoge.png",
+      "croppedRigFile": "parts/ahoge.png",
+      "canvasSize": [
+        864,
+        1152
+      ],
+      "bounds": {
+        "x": 539,
+        "y": 74,
+        "w": 113,
+        "h": 127
+      },
+      "pivot": [
+        589.9,
+        197.0
+      ],
+      "clipBy": null,
+      "defaultVisible": true,
+      "mesh": [
+        6,
+        6
+      ],
+      "opaquePixels": 2002,
+      "alphaMin": 0,
+      "alphaMax": 255,
+      "alphaDustPixels": 0,
+      "occlusionNote": "Tall curved ahoge strand with root overlap for spring physics"
+    }
+  ]
+}

@@ -47,7 +47,14 @@
     <link rel="preload" href="/assets/susu/preview-wp-pc-1.webp" as="image" type="image/webp" fetchpriority="high">
     <link rel="preload" href="/assets/fonts/Inter-400-sub.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="icon" type="image/jpeg" href="/favicon.jpg">
-    <link rel="stylesheet" href="style.css?v=19-susu-live2d">
+    <link rel="stylesheet" href="style.css?v=20-langcore-live2d">
+    <script type="importmap">
+        {
+            "imports": {
+                "@mediapipe/tasks-vision": "/assets/live2d/mediapipe/vision_bundle.mjs"
+            }
+        }
+    </script>
 
     <!-- Umami 流量统计 -->
     <script defer src="https://umami.yaoxi.cloud/script.js" data-website-id="8d2bc13d-c3e6-4109-8511-91d96f979d32"></script>
@@ -765,10 +772,13 @@
         </div>
 
         <div class="susu-controls">
+            <button type="button" class="susu-ctrl-btn" id="susu-mocap-btn" title="开启/关闭网页动捕" aria-label="开启/关闭网页动捕" aria-pressed="false">📷</button>
             <button type="button" class="susu-ctrl-btn" id="susu-talk-btn" title="和苏苏聊天" aria-label="和苏苏聊天">💬</button>
             <button type="button" class="susu-ctrl-btn" id="susu-mini-btn" title="缩小或恢复看板娘" aria-label="缩小或恢复看板娘">↕</button>
             <button type="button" class="susu-ctrl-btn" id="susu-close-btn" title="隐藏看板娘" aria-label="隐藏看板娘">×</button>
         </div>
+
+        <video id="susu-mocap-video" class="susu-mocap-video" playsinline muted aria-hidden="true"></video>
 
         <div class="susu-stage" id="susu-stage" tabindex="0" role="button" aria-label="点击与涂山苏苏互动，或按住拖动位置">
             <div class="susu-shadow" aria-hidden="true"></div>
@@ -820,14 +830,14 @@
     <!-- 背景音乐音频标签 -->
     <audio id="bgMusic" src="/music.mp3" loop preload="none"></audio>
 
-    <!-- Live2D Cubism Web SDK 接入脚本 -->
+    <!-- LangCore WebGL2 Live2D + 网页动捕接入脚本 -->
     <script>
         window.SUSU_LIVE2D_CONFIG = {
             enabled: true,
-            modelJsonUrl: "/assets/live2d/susu/susu.model3.json"
+            rigUrl: "/assets/live2d/susu-upper/rig.json"
         };
     </script>
-    <script defer src="/assets/live2d/susu-live2d-loader.js?v=4"></script>
-    <script src="main.js?v=19-susu-live2d"></script>
+    <script defer src="/assets/live2d/susu-live2d-loader.js?v=5"></script>
+    <script src="main.js?v=20-langcore-live2d"></script>
 </body>
 </html>

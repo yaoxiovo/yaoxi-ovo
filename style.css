@@ -551,6 +551,26 @@ img { display: block; max-width: 100%; }
   color: var(--accent);
 }
 
+.susu-ctrl-btn.is-active {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 0 12px rgba(255, 118, 168, .55);
+}
+
+.susu-ctrl-btn.is-loading {
+  opacity: .72;
+  cursor: wait;
+}
+
+.susu-mocap-video {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
 .susu-stage {
   position: relative;
   width: 100%;

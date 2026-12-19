@@ -117,13 +117,19 @@
 
         fitModel(width, height) {
             if (!this.model) return;
-            const natW = this.model.internalModel?.width || 864;
-            const natH = this.model.internalModel?.height || 1152;
-            const scale = Math.min(width / natW, height / natH) * 0.96;
+            const natW = this.model.internalModel?.width || 3328;
+            const natH = this.model.internalModel?.height || 4992;
+            // 大头上身裁切显示：聚焦呆毛/狐耳 (y≈560) 至上身衣领/袖口 (y≈2520)，水平居中于脸部中心 (x≈1725.5)
+            const cropTop = 560;
+            const cropBottom = 2520;
+            const cropHeight = cropBottom - cropTop;
+            const cropMidY = (cropTop + cropBottom) * 0.5;
+            const faceCenterX = 1725.5;
+            const scale = (height / cropHeight) * (natH / 4992);
             this.model.scale.set(scale);
             this.model.anchor?.set?.(0.5, 0.5);
-            this.model.x = width * 0.5;
-            this.model.y = height * 0.52;
+            this.model.x = width * 0.5 - (faceCenterX - natW * 0.5) * scale;
+            this.model.y = height * 0.5 + (natH * 0.5 - cropMidY) * scale;
         },
 
         bindPointerTracking(stage) {

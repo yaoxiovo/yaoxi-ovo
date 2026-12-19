@@ -465,7 +465,7 @@ img { display: block; max-width: 100%; }
   right: 18px;
   bottom: 18px;
   z-index: 6;
-  width: 158px;
+  width: 180px;
   user-select: none;
   touch-action: none;
   transition: opacity .25s ease, transform .25s ease;
@@ -796,8 +796,8 @@ img { display: block; max-width: 100%; }
 }
 
 @media (max-width: 620px) {
-  .susu-mascot { width: 112px; right: 10px; bottom: 10px; }
-  .susu-mascot.is-mini { width: 82px; }
+  .susu-mascot { width: 124px; right: 10px; bottom: 10px; }
+  .susu-mascot.is-mini { width: 88px; }
   .susu-controls { opacity: 1; }
   .susu-bubble { max-width: 175px; font-size: .72rem; }
 }

@@ -1080,6 +1080,7 @@
     function initSusuMascot() {
         const mascot = document.getElementById("susu-mascot");
         const stage = document.getElementById("susu-stage");
+        const live2dCanvas = document.getElementById("susu-live2d-canvas");
         const sprite = document.getElementById("susu-sprite");
         const earLeft = document.getElementById("susu-ear-left");
         const earRight = document.getElementById("susu-ear-right");
@@ -1157,6 +1158,7 @@
                 earLeft.src = src;
                 earRight.src = src;
             }
+            window.SusuLive2DBridge?.setState?.(currentState);
         }
 
         function showBubble(text, duration = 4200) {
@@ -1236,6 +1238,7 @@
             void mascot.offsetWidth;
             mascot.classList.add("is-excited");
             setTimeout(() => mascot.classList.remove("is-excited"), 650);
+            window.SusuLive2DBridge?.triggerTap?.("TapBody");
             spawnFx(nextState === "shy" ? ["💕", "🍡", "🌸"] : ["✨", "🌟", "🍭"]);
             speakRandom();
         }
@@ -1354,6 +1357,16 @@
         resetIdleTimer();
         scheduleBlink();
         scheduleEarTwitch();
+
+        // 预留真实 Live2D Cubism Web SDK 接入入口（默认 enabled: false，待 moc3 就绪后启用）
+        if (live2dCanvas && window.SusuLive2DBridge?.isEnabled?.()) {
+            window.SusuLive2DBridge.mount({
+                mascot,
+                stage,
+                canvas: live2dCanvas,
+                onReady: () => window.SusuLive2DBridge.setState(currentState)
+            });
+        }
     }
 
     // --- 初始化执行 ---

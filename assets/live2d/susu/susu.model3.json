@@ -1,0 +1,92 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "susu.moc3",
+    "Textures": [
+      "susu.4096/texture_00.png",
+      "susu.4096/texture_01.png"
+    ],
+    "DisplayInfo": "susu.cdi3.json",
+    "Physics": "susu.physics3.json",
+    "Expressions": [
+      {
+        "Name": "smile",
+        "File": "expressions/smile.exp3.json"
+      },
+      {
+        "Name": "wink",
+        "File": "expressions/wink.exp3.json"
+      },
+      {
+        "Name": "surprised",
+        "File": "expressions/surprised.exp3.json"
+      },
+      {
+        "Name": "shy",
+        "File": "expressions/shy.exp3.json"
+      },
+      {
+        "Name": "happy_closed",
+        "File": "expressions/happy_closed.exp3.json"
+      },
+      {
+        "Name": "candy_joy",
+        "File": "expressions/candy_joy.exp3.json"
+      }
+    ],
+    "Motions": {
+      "Idle": [
+        {
+          "File": "motions/idle.motion3.json",
+          "FadeInTime": 0.5,
+          "FadeOutTime": 0.5
+        }
+      ],
+      "Breath": [
+        {
+          "File": "motions/breath.motion3.json",
+          "FadeInTime": 0.4,
+          "FadeOutTime": 0.4
+        }
+      ],
+      "Blink": [
+        {
+          "File": "motions/blink.motion3.json",
+          "FadeInTime": 0.02,
+          "FadeOutTime": 0.05
+        }
+      ],
+      "TapHead": [
+        {
+          "File": "motions/nod.motion3.json",
+          "FadeInTime": 0.15,
+          "FadeOutTime": 0.25
+        }
+      ],
+      "Shake": [
+        {
+          "File": "motions/shake.motion3.json",
+          "FadeInTime": 0.15,
+          "FadeOutTime": 0.25
+        }
+      ]
+    }
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeLOpen",
+        "ParamEyeROpen"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": [
+        "ParamMouthOpenY"
+      ]
+    }
+  ]
+}

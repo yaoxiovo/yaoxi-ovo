@@ -1,0 +1,351 @@
+{
+  "rig_source": "analytic_25d",
+  "preview_only": true,
+  "mouth_mode": "native_cels",
+  "source_sha256": {
+    "psd": "556ba35603681037eeffb12cfe831b9d9c8911b9f60817fa9cb489f6de1979c9",
+    "manifest": "6efeed513ae6b09e9aea7c2b43c2bc34280d46841cd4350a22d69f84144b5cd0"
+  },
+  "calibration": null,
+  "rig_sha256": "bbab7f3c3dce912fb31460164f58e6f5ba6daf8062e97774b5220f8aec2ab0d9",
+  "workflow": "8.6",
+  "teacher_reliable": {},
+  "visual_review": "required",
+  "atlas_filter": {
+    "format": "straight_rgba",
+    "island_bleed_px": 3,
+    "png_roundtrip": true
+  },
+  "edge_stage": {
+    "version": "8.5",
+    "raw_psd_sha256": "ac36415aaf15a44abd0bbfc57b304c05698787ca6e1edc3afd915e5ec14aae5f",
+    "raw_manifest_sha256": "e3742f2f40f1926122ba734880678c8a63d55fd69f944fcad15a3d31d22885fe"
+  },
+  "name": "susu",
+  "model_dir": "/working_dir/c_c31ffa082aec902a/artifacts/file_generation/ttl=63d/intermediate/susu_job/build/p3/model_susu",
+  "moc3_path": "/working_dir/c_c31ffa082aec902a/artifacts/file_generation/ttl=63d/intermediate/susu_job/build/p3/model_susu/susu.moc3",
+  "cmo3_path": null,
+  "moc3_bytes": 5939648,
+  "atlas_pages": 2,
+  "atlas_page_size": 4096,
+  "atlas_used_height": 3570,
+  "deformers_count": 51,
+  "meshes_count": 44,
+  "total_vertices": 100527,
+  "pivots_auto_derived": {
+    "face_center": [
+      1725.5,
+      1435.5
+    ],
+    "face_h": 519.0,
+    "face_top_y": 1176.0,
+    "jaw_y": 1663.86,
+    "collar_y": 1760.0,
+    "head_pivot": [
+      1725.5,
+      1663.86
+    ],
+    "waist_pivot": [
+      1725.5,
+      2843.0
+    ],
+    "measured_collar_y": 1760.0,
+    "tail_axes": [
+      [
+        [
+          1363.6874803114172,
+          1584.9185005175284
+        ],
+        [
+          336.06642365330094,
+          2572.8903233427836
+        ]
+      ]
+    ]
+  },
+  "mouth_anchor_form": 0.0,
+  "vowel_lipsync": true,
+  "flow_physics": {
+    "enabled": true,
+    "face_h": 519.0,
+    "face_cx": 1725.5,
+    "rear_flow": {
+      "enabled": false,
+      "reason": "short_cropped_back_hair",
+      "drape_over_face_h": 0.2351
+    },
+    "skirt_flow": {
+      "enabled": false,
+      "reason": "no_skirt_layer"
+    },
+    "iris_jelly": {
+      "enabled": true,
+      "gain": 1.0,
+      "eyes": {
+        "R": {
+          "center": [
+            1626.5,
+            1412.5
+          ],
+          "size": [
+            99,
+            111
+          ],
+          "main_glint": [
+            456,
+            1664.5065789473683,
+            1424.109649122807
+          ],
+          "sub_glint": [
+            121,
+            1636.0,
+            1424.0
+          ]
+        },
+        "L": {
+          "center": [
+            1873.5,
+            1472.5
+          ],
+          "size": [
+            81,
+            99
+          ],
+          "main_glint": [
+            605,
+            1891.9735537190084,
+            1493.4611570247935
+          ],
+          "sub_glint": [
+            291,
+            1888.656357388316,
+            1450.6872852233678
+          ]
+        }
+      }
+    },
+    "lid_flick": {
+      "enabled": true,
+      "gain": 1.0,
+      "sides": {
+        "R": {
+          "lash_w": 152.0,
+          "x_inner": 1702.0,
+          "hinge_offset": 89.68,
+          "hinge_span": 53.2
+        },
+        "L": {
+          "lash_w": 120.0,
+          "x_inner": 1819.0,
+          "hinge_offset": 70.8,
+          "hinge_span": 42.0
+        }
+      }
+    },
+    "ahoge": {
+      "enabled": false,
+      "reason": "smooth_crown_no_protruding_tuft",
+      "tuft_over_face_h": 0.0347
+    },
+    "bodice_cloth": {
+      "enabled": true,
+      "top_lock_y": 2443.36,
+      "bot_lock_y": 2804.07,
+      "top_taper_px": 106.39,
+      "bot_taper_px": 158.29,
+      "center_x": 1620.5,
+      "half_w_px": 429.22,
+      "x_taper_px": 138.94,
+      "shear_w_px": 148.68,
+      "free_span_over_face_h": 0.695,
+      "gain": 1.0
+    }
+  },
+  "physics_verification": {
+    "all_pass": true,
+    "channels": {
+      "ParamHairFront1": {
+        "pass": true,
+        "primary_wave": "standard",
+        "calibrated_scale": 1.06239,
+        "scale_factor": 0.531195,
+        "peak_ratio": 0.86,
+        "saturation_time_ratio": 0.0,
+        "residual_after_2s_stop": 0.0084
+      },
+      "ParamHairFront2": {
+        "pass": true,
+        "primary_wave": "standard",
+        "calibrated_scale": 1.07041,
+        "scale_factor": 0.465396,
+        "peak_ratio": 0.86,
+        "saturation_time_ratio": 0.0,
+        "residual_after_2s_stop": 0.0223
+      },
+      "ParamHairSide1": {
+        "pass": true,
+        "primary_wave": "standard",
+        "calibrated_scale": 1.08088,
+        "scale_factor": 0.54044,
+        "peak_ratio": 0.86,
+        "saturation_time_ratio": 0.0,
+        "residual_after_2s_stop": 0.0133
+      },
+      "ParamHairSide2": {
+        "pass": true,
+        "primary_wave": "standard",
+        "calibrated_scale": 1.3764,
+        "scale_factor": 0.598435,
+        "peak_ratio": 0.86,
+        "saturation_time_ratio": 0.0,
+        "residual_after_2s_stop": 0.0125
+      },
+      "ParamTailSwing1": {
+        "pass": true,
+        "primary_wave": "standard",
+        "calibrated_scale": 1.10619,
+        "scale_factor": 0.553095,
+        "peak_ratio": 0.8418,
+        "saturation_time_ratio": 0.0,
+        "residual_after_2s_stop": 0.0159
+      },
+      "ParamTailSwing2": {
+        "pass": true,
+        "primary_wave": "standard",
+        "calibrated_scale": 1.41373,
+        "scale_factor": 0.614665,
+        "peak_ratio": 0.86,
+        "saturation_time_ratio": 0.0,
+        "residual_after_2s_stop": 0.0112
+      },
+      "ParamPendantSwing": {
+        "pass": true,
+        "primary_wave": "standard",
+        "calibrated_scale": 0.7765,
+        "scale_factor": 0.38825,
+        "peak_ratio": 0.8093,
+        "saturation_time_ratio": 0.0,
+        "residual_after_2s_stop": 0.0001
+      },
+      "ParamEarTwitchR": {
+        "pass": true,
+        "primary_wave": "standard",
+        "calibrated_scale": 0.80701,
+        "scale_factor": 0.403505,
+        "peak_ratio": 0.86,
+        "saturation_time_ratio": 0.0,
+        "residual_after_2s_stop": 0.0
+      },
+      "ParamEarTwitchL": {
+        "pass": true,
+        "primary_wave": "standard",
+        "calibrated_scale": 0.7266,
+        "scale_factor": 0.3633,
+        "peak_ratio": 0.7783,
+        "saturation_time_ratio": 0.0,
+        "residual_after_2s_stop": 0.0
+      },
+      "ParamCoatFlap1": {
+        "pass": true,
+        "primary_wave": "standard",
+        "calibrated_scale": 1.18862,
+        "scale_factor": 0.59431,
+        "peak_ratio": 0.86,
+        "saturation_time_ratio": 0.0,
+        "residual_after_2s_stop": 0.0157
+      },
+      "ParamCoatFlap2": {
+        "pass": true,
+        "primary_wave": "standard",
+        "calibrated_scale": 1.4506,
+        "scale_factor": 0.630696,
+        "peak_ratio": 0.86,
+        "saturation_time_ratio": 0.0,
+        "residual_after_2s_stop": 0.0111
+      },
+      "ParamSleeve1": {
+        "pass": true,
+        "primary_wave": "standard",
+        "calibrated_scale": 1.09953,
+        "scale_factor": 0.549765,
+        "peak_ratio": 0.86,
+        "saturation_time_ratio": 0.0,
+        "residual_after_2s_stop": 0.007
+      },
+      "ParamSleeve2": {
+        "pass": true,
+        "primary_wave": "standard",
+        "calibrated_scale": 1.32202,
+        "scale_factor": 0.574791,
+        "peak_ratio": 0.86,
+        "saturation_time_ratio": 0.0,
+        "residual_after_2s_stop": 0.0137
+      },
+      "ParamClothX": {
+        "pass": true,
+        "primary_wave": "standard",
+        "calibrated_scale": 3.27588,
+        "scale_factor": 3.27588,
+        "peak_ratio": 0.5208,
+        "saturation_time_ratio": 0.0,
+        "residual_after_2s_stop": 0.0
+      },
+      "ParamClothY": {
+        "pass": true,
+        "primary_wave": "nod",
+        "calibrated_scale": 8.87957,
+        "scale_factor": 8.87957,
+        "peak_ratio": 0.86,
+        "saturation_time_ratio": 0.0,
+        "residual_after_2s_stop": 0.0001
+      },
+      "ParamJellyX": {
+        "pass": true,
+        "primary_wave": "gaze",
+        "calibrated_scale": 2.70188,
+        "scale_factor": 2.70188,
+        "peak_ratio": 0.86,
+        "saturation_time_ratio": 0.0,
+        "residual_after_2s_stop": 0.0
+      },
+      "ParamJellyYR": {
+        "pass": true,
+        "primary_wave": "blink",
+        "calibrated_scale": 3.02408,
+        "scale_factor": 3.02408,
+        "peak_ratio": 0.86,
+        "saturation_time_ratio": 0.0,
+        "residual_after_2s_stop": 0.0
+      },
+      "ParamJellyYL": {
+        "pass": true,
+        "primary_wave": "blink",
+        "calibrated_scale": 3.02408,
+        "scale_factor": 3.02408,
+        "peak_ratio": 0.86,
+        "saturation_time_ratio": 0.0,
+        "residual_after_2s_stop": 0.0
+      },
+      "ParamFlickR": {
+        "pass": true,
+        "primary_wave": "blink",
+        "calibrated_scale": 1.70447,
+        "scale_factor": 1.70447,
+        "peak_ratio": 0.86,
+        "saturation_time_ratio": 0.0,
+        "residual_after_2s_stop": 0.0
+      },
+      "ParamFlickL": {
+        "pass": true,
+        "primary_wave": "blink",
+        "calibrated_scale": 1.70447,
+        "scale_factor": 1.70447,
+        "peak_ratio": 0.86,
+        "saturation_time_ratio": 0.0,
+        "residual_after_2s_stop": 0.0
+      }
+    }
+  },
+  "warnings": [],
+  "elapsed_sec": 11.9
+}

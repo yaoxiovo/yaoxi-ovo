@@ -773,6 +773,9 @@
         <div class="susu-stage" id="susu-stage" tabindex="0" role="button" aria-label="点击与涂山苏苏互动，或按住拖动位置">
             <div class="susu-shadow" aria-hidden="true"></div>
 
+            <!-- 预留真实 Live2D Cubism Web SDK 渲染画布（等 .moc3 导出并启用 SUSU_LIVE2D_CONFIG.enabled 后自动接管） -->
+            <canvas id="susu-live2d-canvas" class="susu-live2d-canvas" hidden aria-hidden="true"></canvas>
+
             <!-- 分层 1: 蓬松狐尾摇摆层 -->
             <div class="susu-tail-layer" aria-hidden="true">
                 <svg viewBox="0 0 120 120" class="susu-tail-svg">
@@ -817,6 +820,14 @@
     <!-- 背景音乐音频标签 -->
     <audio id="bgMusic" src="/music.mp3" loop preload="none"></audio>
 
+    <!-- Live2D Cubism Web SDK 接入脚本 -->
+    <script>
+        window.SUSU_LIVE2D_CONFIG = {
+            enabled: true,
+            modelJsonUrl: "/assets/live2d/susu/susu.model3.json"
+        };
+    </script>
+    <script defer src="/assets/live2d/susu-live2d-loader.js?v=2"></script>
     <script src="main.js?v=16-cyl-copy"></script>
 </body>
 </html>

@@ -1,0 +1,13 @@
+{
+  "pass": true,
+  "evaluator": "pure_python_cubism_quad",
+  "consistency": null,
+  "visual_review": "required",
+  "uv_oob": 0,
+  "poses_tested": 112,
+  "total_flipped_triangles": 0,
+  "zero_crossing_slope_ratio_x": 1.0028,
+  "zero_crossing_slope_ratio_y": 1.0,
+  "errors": [],
+  "physics_gate_pass": true
+}

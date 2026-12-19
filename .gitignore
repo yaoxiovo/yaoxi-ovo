@@ -1,5 +1,5 @@
 node_modules/
-.wrangler/
+dist/
 assets/fonts/*-latin.woff2
 assets/fonts/fonts.css
 assets/fonts/remixicon.css

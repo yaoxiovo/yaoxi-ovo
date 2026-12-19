@@ -68,45 +68,45 @@
         "理念": { "zh-TW": "理念", "en": "Values" },
         "统计": { "zh-TW": "統計", "en": "Analytics" },
         "联系": { "zh-TW": "聯絡", "en": "Contact" },
-        "瑶曦 Yaoxi 的个人主页 - 高一独立开发者": { "zh-TW": "瑤曦 Yaoxi 的個人首頁 - 高一獨立開發者", "en": "Yaoxi's Homepage - High School Independent Developer" },
+        "瑶曦个人主页 - 高一独立开发者 · 入团积极分子": { "zh-TW": "瑤曦個人首頁 - 高一獨立開發者 · 入團積極分子", "en": "Yaoxi's Homepage - High School Developer & Youth League Activist" },
 
         // Hero 轮播
         "你好，我是瑶曦": { "zh-TW": "你好，我是瑤曦", "en": "Hi, I'm Yaoxi" },
-        "一名高一在读的独立开发者，在课余时间持续学习前端、Node.js 服务与边缘计算，把想法做成真正能用的线上产品。": { "zh-TW": "一名高一在讀的獨立開發者，在課餘時間持續學習前端、Node.js 服務與邊緣運算，把想法做成真正能用的線上產品。", "en": "A 10th-grade independent developer learning frontend, Node.js services and edge computing after school, turning ideas into live products." },
+        "一名高一在读的独立开发者与入团积极分子，牢记“青年兴则国家兴，青年强则国家强”的嘱托，课余坚持写代码、钻研前端与全栈技术，立志科技自立自强，把青春理想化作真抓实干的线上作品。": { "zh-TW": "一名高一在讀的獨立開發者與入團積極分子，牢記「青年興則國家興，青年強則國家強」的囑託，課餘堅持寫程式、鑽研前端與全端技術，立志科技自立自強，把青春理想化作真抓實幹的線上作品。", "en": "A 10th-grade independent developer and Youth League activist, inspired by 'When youth thrive, the nation thrives.' Coding after class in frontend and full-stack tech to build self-reliant, practical online products." },
         "从页面到服务，亲手搭建整套生态": { "zh-TW": "從頁面到服務，親手搭建整套生態", "en": "From Interfaces to Services, Built End to End" },
-        "从博客、壁纸站、AI 生图台到统一认证与 R2 存储调度，用简洁的界面与稳定的工程实践串联日常创作与工具需求。": { "zh-TW": "從部落格、桌布站、AI 生圖台到統一認證與 R2 儲存調度，以簡潔的介面與穩定的工程實踐串聯日常創作與工具需求。", "en": "From a blog, wallpaper gallery and AI image studio to unified SSO and R2 storage routing, clean UI and steady engineering connect my daily tools." },
+        "数字中国，青年当先。坚持“以人民为中心”的发展思想，从博客、壁纸站、AI 生图台到统一认证与 R2 存储调度，用扎实工程实践服务同学日常学习与创作需求。": { "zh-TW": "數位中國，青年當先。堅持「以人民為中心」的發展思想，從部落格、桌布站、AI 生圖台到統一認證與 R2 儲存調度，用紮實工程實踐服務同學日常學習與創作需求。", "en": "Youth leading the way in Digital China. Guided by a people-centered approach, I connect a blog, wallpaper site, AI image studio, unified SSO and R2 storage routing to serve classmates' daily study and creative needs." },
         "保持好奇，做开放而可靠的作品": { "zh-TW": "保持好奇，做開放而可靠的作品", "en": "Stay Curious, Build Open and Reliable Work" },
-        "坚持语义化结构、明暗主题适配与无障碍细节，在公开分享和持续迭代中记录成长轨迹。": { "zh-TW": "堅持語意化結構、明暗主題適配與無障礙細節，在公開分享和持續迭代中記錄成長軌跡。", "en": "Committed to semantic markup, adaptive light/dark themes and accessibility details while sharing notes and iterating in public." },
+        "“开放带来进步，封闭必然落后。”坚持“四个自信”，恪守语义化结构、明暗主题适配与无障碍细节，在公开分享与守正创新中记录新时代青年的成长轨迹。": { "zh-TW": "「開放帶來進步，封閉必然落後。」堅持「四個自信」，恪守語意化結構、明暗主題適配與無障礙細節，在公開分享與守正創新中記錄新時代青年的成長軌跡。", "en": "'Openness brings progress; isolation leads to backwardness.' Upholding the Four Confidences, semantic markup, adaptive themes and accessibility while sharing openly and innovating." },
 
         // 关于与近况
         "关于与近况": { "zh-TW": "關於與近況", "en": "About & Highlights" },
         "关于我": { "zh-TW": "關於我", "en": "About" },
-        "高一在读，课余写代码": { "zh-TW": "高一在讀，課餘寫程式", "en": "High School Freshman Coding After Class" },
-        "目前是一名高一学生，利用课余时间自学并实践 Web 前端重构、轻量全栈应用与自动化部署，保持对技术与设计的持续热情。": { "zh-TW": "目前是一名高一學生，利用課餘時間自學並實踐 Web 前端重構、輕量全端應用與自動化部署，保持對技術與設計的持續熱情。", "en": "Currently a 10th-grade student teaching myself web frontend refactoring, lightweight full-stack apps and automated deployment." },
+        "不忘初心、牢记使命 · 高一入团积极分子": { "zh-TW": "不忘初心、牢記使命 · 高一入團積極分子", "en": "Stay True to Our Original Aspiration · Youth League Activist" },
+        "作为高一在读学生、入团积极分子及学生分会干事（参与主席团培训），始终牢记“全心全意为人民服务”的宗旨，课余深耕代码与前端重构，在实践锻炼中热情服务同学。": { "zh-TW": "作為高一在讀學生、入團積極分子及學生分會幹事（參與主席團培訓），始終牢記「全心全意為人民服務」的宗旨，課餘深耕程式與前端重構，在實踐鍛鍊中熱情服務同學。", "en": "As a 10th-grade student, Youth League activist and Student Union officer (presidium training), I uphold the commitment to serve the people, honing coding skills after class and serving classmates." },
         "浏览项目": { "zh-TW": "瀏覽專案", "en": "Explore projects" },
 
         "写作与记录": { "zh-TW": "寫作與記錄", "en": "Writing & Notes" },
-        "瑶曦博客 · 知识库与随笔": { "zh-TW": "瑤曦部落格 · 知識庫與隨筆", "en": "Yaoxi Blog · Notes & Knowledge Base" },
-        "基于 Astro 5 定制的多内容集合博客，记录技术折腾、教程、小说、歌单、漫画与日常随笔。": { "zh-TW": "基於 Astro 5 客製的多內容集合部落格，記錄技術實作、教學、小說、歌單、漫畫與日常隨筆。", "en": "A customized Astro 5 blog with multiple content collections covering technical notes, tutorials, novels, playlists, comics and essays." },
+        "瑶曦博客 · 传播正能量与知识沉淀": { "zh-TW": "瑤曦部落格 · 傳播正能量與知識沉澱", "en": "Yaoxi Blog · Positive Energy & Knowledge Base" },
+        "基于 Astro 5 定制的多内容集合博客，弘扬社会主义核心价值观，传播青春正能量，用心记录技术探索、学习教程、随笔感悟与文化生活。": { "zh-TW": "基於 Astro 5 客製的多內容集合部落格，弘揚社會主義核心價值觀，傳播青春正能量，用心記錄技術探索、學習教學、隨筆感悟與文化生活。", "en": "A customized Astro 5 blog promoting core socialist values and youthful positive energy, documenting tech explorations, tutorials, essays and cultural life." },
         "瑶曦博客": { "zh-TW": "瑤曦部落格", "en": "Yaoxi Blog" },
 
-        "技能与工具": { "zh-TW": "技能與工具", "en": "Skills & Stack" },
-        "常用技术栈与实践重心": { "zh-TW": "常用技術棧與實踐重心", "en": "Core Stack & Focus Areas" },
+        "技能与本领": { "zh-TW": "技能與本領", "en": "Skills & Capabilities" },
+        "工欲善其事，必先利其器 · 练就过硬本领": { "zh-TW": "工欲善其事，必先利其器 · 練就過硬本領", "en": "Sharpen Tools First · Master Solid Skills" },
         "Cloudflare / Linux 运维": { "zh-TW": "Cloudflare / Linux 維運", "en": "Cloudflare / Linux Ops" },
 
         "工程实践": { "zh-TW": "工程實踐", "en": "Engineering" },
-        "边缘加速与自动化交付": { "zh-TW": "邊緣加速與自動化交付", "en": "Edge Acceleration & Automated Delivery" },
-        "习惯使用 GitHub Actions 远端构建、Cloudflare Workers / EdgeOne 边缘加速以及零构建的轻量 Node.js 服务。": { "zh-TW": "習慣使用 GitHub Actions 遠端建置、Cloudflare Workers / EdgeOne 邊緣加速以及零建置的輕量 Node.js 服務。", "en": "Using GitHub Actions remote CI, Cloudflare Workers / EdgeOne edge acceleration and lightweight zero-build Node.js services." },
+        "行胜于言 · 边缘加速与自动化交付": { "zh-TW": "行勝於言 · 邊緣加速與自動化交付", "en": "Actions Speak Louder · Edge & Automation" },
+        "发扬“空谈误国，实干兴邦”的精神，运用 GitHub Actions 远端构建、Cloudflare Workers / EdgeOne 边缘加速及零构建 Node.js 服务，稳步推进项目落地。": { "zh-TW": "發揚「空談誤國，實幹興邦」的精神，運用 GitHub Actions 遠端建置、Cloudflare Workers / EdgeOne 邊緣加速及零建置 Node.js 服務，穩步推進專案落地。", "en": "Embracing 'empty talk harms the nation, solid work builds it,' using GitHub Actions remote CI, Cloudflare Workers / EdgeOne edge acceleration and zero-build Node.js services." },
         "查看技术方向": { "zh-TW": "查看技術方向", "en": "View focus areas" },
 
         "设计体验": { "zh-TW": "設計體驗", "en": "Design" },
-        "清晰排版与无障碍细节": { "zh-TW": "清晰排版與無障礙細節", "en": "Clear Typography & Accessibility" },
-        "关注暖色主题系统、响应式网格、适度微动效与 WCAG 对比度适配，让页面在不同设备上都保持舒适易读。": { "zh-TW": "關注暖色主題系統、響應式網格、適度微動效與 WCAG 對比度適配，讓頁面在不同裝置上都保持舒適易讀。", "en": "Focusing on warm theme tokens, responsive grids, subtle motion and WCAG contrast so every screen stays comfortable to read." },
+        "润物无声 · 清晰排版与无障碍细节": { "zh-TW": "潤物無聲 · 清晰排版與無障礙細節", "en": "Quiet Craft · Clear Typography & Accessibility" },
+        "坚持“以人为本”的细节打磨，注重暖色主题、响应式网格与 WCAG 对比度适配，让每位同学在不同设备上都能获得舒心无障碍的浏览体验。": { "zh-TW": "堅持「以人為本」的細節打磨，注重暖色主題、響應式網格與 WCAG 對比度適配，讓每位同學在不同裝置上都能獲得舒心無障礙的瀏覽體驗。", "en": "People-first refinement with warm theme tokens, responsive grids and WCAG contrast so every classmate enjoys comfortable, accessible browsing on any device." },
         "了解设计理念": { "zh-TW": "瞭解設計理念", "en": "Read principles" },
 
         "联系与交流": { "zh-TW": "聯絡與交流", "en": "Connect" },
-        "欢迎交流与合作": { "zh-TW": "歡迎交流與合作", "en": "Say Hello or Collaborate" },
-        "无论是技术探讨、项目反馈还是交个朋友，都可以点击下方按钮复制联系方式，随时留言。": { "zh-TW": "無論是技術探討、專案回饋還是交個朋友，都可以點擊下方按鈕複製聯絡方式，隨時留言。", "en": "For technical chats, project feedback or just saying hi, click below to copy my contact details anytime." },
+        "海内存知己，天涯若比邻": { "zh-TW": "海內存知己，天涯若比鄰", "en": "True Friends Know No Distance" },
+        "“独行快，众行远。”无论是学习交流、技术切磋还是服务同学的建议，都欢迎点击下方按钮复制联系方式，期待与志同道合的伙伴携手同行。": { "zh-TW": "「獨行快，眾行遠。」無論是學習交流、技術切磋還是服務同學的建議，都歡迎點擊下方按鈕複製聯絡方式，期待與志同道合的夥伴攜手同行。", "en": "'If you want to go fast, go alone; if you want to go far, go together.' Reach out anytime for study exchanges, tech discussions or suggestions to serve classmates." },
         "QQ 联系": { "zh-TW": "QQ 聯絡", "en": "QQ" },
         "电子邮箱": { "zh-TW": "電子郵件", "en": "Email" },
 
@@ -118,53 +118,53 @@
 
         "内容站": { "zh-TW": "內容站", "en": "Publishing" },
         "瑶曦博客（Yaoxi Blog）": { "zh-TW": "瑤曦部落格（Yaoxi Blog）", "en": "Yaoxi Blog" },
-        "基于 Astro 5、Svelte 5 与 React 19 深度定制的个人博客与知识库，覆盖文章、动态、小说、教程、歌单与漫画，并内置内容质量门禁与防伪校验。": { "zh-TW": "基於 Astro 5、Svelte 5 與 React 19 深度客製的個人部落格與知識庫，涵蓋文章、動態、小說、教學、歌單與漫畫，並內建內容品質門禁與防偽校驗。", "en": "A customized Astro 5, Svelte 5 and React 19 blog and knowledge base covering posts, moments, novels, guides, music and comics with quality gates and seal checks." },
+        "基于 Astro 5、Svelte 5 与 React 19 定制的个人博客与知识库，弘扬社会主义核心价值观与青春正能量，覆盖文章、动态、小说、教程、歌单与漫画，并内置内容质量门禁与防伪校验。": { "zh-TW": "基於 Astro 5、Svelte 5 與 React 19 客製的個人部落格與知識庫，弘揚社會主義核心價值觀與青春正能量，涵蓋文章、動態、小說、教學、歌單與漫畫，並內建內容品質門禁與防偽校驗。", "en": "A customized Astro 5, Svelte 5 and React 19 blog promoting core socialist values and positive energy, covering posts, moments, novels, guides, music and comics with quality gates." },
 
         "图像平台": { "zh-TW": "圖像平台", "en": "Media" },
         "LumiTape 壁纸站": { "zh-TW": "LumiTape 桌布站", "en": "LumiTape Wallpapers" },
-        "高清壁纸浏览与原图分发站，支持单张与批量下载、在线裁剪、EdgeOne 边缘加速传输与 One Tap 统一登录。": { "zh-TW": "高畫質桌布瀏覽與原圖分發站，支援單張與批次下載、線上裁切、EdgeOne 邊緣加速傳輸與 One Tap 統一登入。", "en": "An HD wallpaper gallery and original-file delivery platform with single/batch downloads, online cropping, EdgeOne acceleration and One Tap SSO." },
+        "践行“人民对美好生活的向往”理念，打造美化生活的高清壁纸浏览与原图分发站，支持单张与批量下载、在线裁剪、EdgeOne 边缘加速传输与 One Tap 统一登录。": { "zh-TW": "實踐「人民對美好生活的嚮往」理念，打造美化生活的高畫質桌布瀏覽與原圖分發站，支援單張與批次下載、線上裁切、EdgeOne 邊緣加速傳輸與 One Tap 統一登入。", "en": "Guided by the aspiration for a better life, an HD wallpaper gallery and original-file platform beautifying everyday screens with batch downloads, cropping, EdgeOne CDN and One Tap SSO." },
 
         "AI 创作": { "zh-TW": "AI 創作", "en": "AI Studio" },
-        "基于 Node.js 22 原生 HTTP 与 SQLite 零构建搭建的 AI 生图网站，适配 OpenAI、Gemini 与 Imagen 多渠道，提供参考图生成、公开画廊与配额后台。": { "zh-TW": "基於 Node.js 22 原生 HTTP 與 SQLite 零建置搭建的 AI 生圖網站，適配 OpenAI、Gemini 與 Imagen 多管道，提供參考圖生成、公開畫廊與配額後台。", "en": "A zero-build AI image generation site built on Node.js 22 HTTP and SQLite, supporting OpenAI, Gemini and Imagen with reference images, a public gallery and admin quotas." },
+        "探索数字创意普惠共享，基于 Node.js 22 原生 HTTP 与 SQLite 零构建搭建的 AI 生图网站，适配 OpenAI、Gemini 与 Imagen 多渠道，提供参考图生成与公开画廊共享。": { "zh-TW": "探索數位創意普惠共享，基於 Node.js 22 原生 HTTP 與 SQLite 零建置搭建的 AI 生圖網站，適配 OpenAI、Gemini 與 Imagen 多管道，提供參考圖生成與公開畫廊共享。", "en": "Exploring inclusive digital creativity: a zero-build AI image generation site on Node.js 22 HTTP and SQLite, supporting OpenAI, Gemini and Imagen with a shared public gallery." },
 
         "身份服务": { "zh-TW": "身分服務", "en": "Identity" },
         "Yaoxi 统一认证中心": { "zh-TW": "Yaoxi 統一認證中心", "en": "Yaoxi Accounts SSO" },
-        "服务于 *.yaoxi.wiki 与 *.yaoxi.cloud 的统一 SSO 认证网关，支持 Passkey 通行密钥、One Tap 快捷登录与多应用权限管理。": { "zh-TW": "服務於 *.yaoxi.wiki 與 *.yaoxi.cloud 的統一 SSO 認證閘道，支援 Passkey 通行金鑰、One Tap 快捷登入與多應用權限管理。", "en": "A unified SSO gateway serving *.yaoxi.wiki and *.yaoxi.cloud with Passkey sign-in, One Tap login and multi-app access control." },
+        "秉持“让数据多跑路，让同学少跑腿”的便民宗旨，为 *.yaoxi.wiki 与 *.yaoxi.cloud 提供统一 SSO 认证网关，支持 Passkey 通行密钥、One Tap 快捷登录与多应用权限管理。": { "zh-TW": "秉持「讓資料多跑路，讓同學少跑腿」的便民宗旨，為 *.yaoxi.wiki 與 *.yaoxi.cloud 提供統一 SSO 認證閘道，支援 Passkey 通行金鑰、One Tap 快捷登入與多應用權限管理。", "en": "Built on the principle 'let data run more so students run less,' a unified SSO gateway for *.yaoxi.wiki and *.yaoxi.cloud with Passkey and One Tap login." },
 
         "云存储": { "zh-TW": "雲端儲存", "en": "Storage" },
         "R2 统一存储池": { "zh-TW": "R2 統一儲存池", "en": "R2 Storage Pool" },
-        "多账号 Cloudflare R2 管理与虚拟存储池调度服务，提供 AES-256-GCM 凭据加密、9.9 GB 免费额度锁写保护、多账号串联调度与 MCP 接口。": { "zh-TW": "多帳號 Cloudflare R2 管理與虛擬儲存池調度服務，提供 AES-256-GCM 憑證加密、9.9 GB 免費額度鎖寫保護、多帳號串聯調度與 MCP 介面。", "en": "Multi-account Cloudflare R2 management and virtual storage pool routing with AES-256-GCM credential encryption, 9.9 GB write-lock guards and MCP tools." },
+        "落实集约高效与资源统筹理念，实现多账号 Cloudflare R2 管理与虚拟存储池调度，提供 AES-256-GCM 凭据加密、9.9 GB 免费额度锁写保护与 MCP 接口，助力资源共享与共同富裕。": { "zh-TW": "落實集約高效與資源統籌理念，實現多帳號 Cloudflare R2 管理與虛擬儲存池調度，提供 AES-256-GCM 憑證加密、9.9 GB 免費額度鎖寫保護與 MCP 介面，助力資源共享與共同富裕。", "en": "Coordinated, intensive resource pooling for multi-account Cloudflare R2 storage with AES-256-GCM encryption, 9.9 GB free-tier write locks and MCP tools for shared prosperity." },
 
         "跨端工具": { "zh-TW": "跨端工具", "en": "Cross-Platform" },
         "Yaoxi Hub & 视频下载器": { "zh-TW": "Yaoxi Hub & 影片下載器", "en": "Yaoxi Hub & Video Downloader" },
-        "零依赖抖音 / B 站源视频解析下载工具与 Yaoxi Hub 安卓客户端，覆盖 Android APK、Web、CLI 与 Cloudflare Workers，由 GitHub Actions 自动构建发布。": { "zh-TW": "零依賴抖音 / B 站源影片解析下載工具與 Yaoxi Hub 安卓用戶端，涵蓋 Android APK、Web、CLI 與 Cloudflare Workers，由 GitHub Actions 自動建置發布。", "en": "A zero-dependency Douyin/Bilibili source video downloader and Yaoxi Hub Android app across APK, Web, CLI and Cloudflare Workers, released via GitHub Actions." },
+        "立足实用便民，打造零依赖抖音 / B 站源视频解析下载工具与 Yaoxi Hub 安卓客户端，覆盖 Android APK、Web、CLI 与 Cloudflare Workers，由 GitHub Actions 远端构建发布。": { "zh-TW": "立足實用便民，打造零依賴抖音 / B 站源影片解析下載工具與 Yaoxi Hub 安卓用戶端，涵蓋 Android APK、Web、CLI 與 Cloudflare Workers，由 GitHub Actions 遠端建置發布。", "en": "Practical and convenient: a zero-dependency Douyin/Bilibili source video downloader and Yaoxi Hub Android app across APK, Web, CLI and Workers, built via GitHub Actions." },
 
         "数据分析": { "zh-TW": "資料分析", "en": "Analytics" },
         "Umami 站点统计": { "zh-TW": "Umami 站點統計", "en": "Umami Analytics" },
-        "自建部署的 Umami 3 与 PostgreSQL 流量分析服务，无 Cookie 隐私友好追踪，为旗下多个站点提供实时访问监测。": { "zh-TW": "自建部署的 Umami 3 與 PostgreSQL 流量分析服務，無 Cookie 隱私友善追蹤，為旗下多個站點提供即時造訪監測。", "en": "Self-hosted Umami 3 and PostgreSQL analytics providing cookieless, privacy-friendly traffic monitoring across multiple sites." },
+        "坚持“没有调查就没有发言权”的务实作风，自建部署 Umami 3 与 PostgreSQL 无 Cookie 隐私友好流量分析服务，为服务同学与站点优化提供客观数据支撑。": { "zh-TW": "堅持「沒有調查就沒有發言權」的務實作風，自建部署 Umami 3 與 PostgreSQL 無 Cookie 隱私友善流量分析服務，為服務同學與站點優化提供客觀數據支撐。", "en": "Guided by 'no investigation, no right to speak,' self-hosted cookieless Umami 3 and PostgreSQL analytics providing objective insights to better serve users." },
 
         // 技术方向
         "界面与体验 (Web UI)": { "zh-TW": "介面與體驗 (Web UI)", "en": "Interfaces & Experience (Web UI)" },
-        "注重清晰的信息层级、暖色主题与响应式布局，合理使用 Astro、Next.js 与原生 HTML/CSS，追求轻快且耐看的阅读与操作体验。": { "zh-TW": "注重清晰的資訊層級、暖色主題與響應式版面，合理使用 Astro、Next.js 與原生 HTML/CSS，追求輕快且耐看的閱讀與操作體驗。", "en": "Focused on clear hierarchy, warm themes and responsive layouts with Astro, Next.js and vanilla HTML/CSS for fast, calm usability." },
+        "致广大而尽精微。注重清晰的信息层级、暖色主题与响应式布局，合理使用 Astro、Next.js 与原生 HTML/CSS，用心服务好每位访问者的阅读与操作体验。": { "zh-TW": "致廣大而盡精微。注重清晰的資訊層級、暖色主題與響應式版面，合理使用 Astro、Next.js 與原生 HTML/CSS，用心服務好每位造訪者的閱讀與操作體驗。", "en": "Broad in vision, meticulous in detail. Focused on clear hierarchy, warm themes and responsive layouts with Astro, Next.js and vanilla HTML/CSS to serve every visitor." },
         "全栈与原生服务 (Full-Stack)": { "zh-TW": "全端與原生服務 (Full-Stack)", "en": "Full-Stack & Native Services" },
-        "熟悉 Node.js 原生 HTTP、Fastify、SQLite 与 PostgreSQL，偏好低依赖、结构清晰的后端设计，覆盖 SSO 认证、对象存储调度与 AI 接口适配。": { "zh-TW": "熟悉 Node.js 原生 HTTP、Fastify、SQLite 與 PostgreSQL，偏好低依賴、結構清晰的後端設計，涵蓋 SSO 認證、物件儲存調度與 AI 介面適配。", "en": "Working with native Node.js HTTP, Fastify, SQLite and PostgreSQL—preferring low-dependency backends for SSO, storage routing and AI adapters." },
+        "打铁还需自身硬。熟悉 Node.js 原生 HTTP、Fastify、SQLite 与 PostgreSQL，坚持低依赖、结构清晰的后端设计，稳妥支撑 SSO 便民认证与共享存储调度。": { "zh-TW": "打鐵還需自身硬。熟悉 Node.js 原生 HTTP、Fastify、SQLite 與 PostgreSQL，堅持低依賴、結構清晰的後端設計，穩妥支撐 SSO 便民認證與共享儲存調度。", "en": "To forge iron, one must be strong. Working with native Node.js HTTP, Fastify, SQLite and PostgreSQL to reliably power convenient SSO and shared storage." },
         "边缘与运维自动化 (Edge & Ops)": { "zh-TW": "邊緣與維運自動化 (Edge & Ops)", "en": "Edge & Operations Automation" },
-        "结合 Cloudflare Workers / R2、EdgeOne 加速、Nginx 反向代理与 GitHub Actions 远端 CI，让个人项目保持稳定分发与高效迭代。": { "zh-TW": "結合 Cloudflare Workers / R2、EdgeOne 加速、Nginx 反向代理與 GitHub Actions 遠端 CI，讓個人專案保持穩定分發與高效迭代。", "en": "Combining Cloudflare Workers / R2, EdgeOne CDN, Nginx reverse proxies and GitHub Actions CI for reliable delivery and rapid iteration." },
+        "科技赋能实干。结合 Cloudflare Workers / R2、EdgeOne 加速、Nginx 反向代理与 GitHub Actions 远端 CI，让线上服务高效稳定、行稳致远。": { "zh-TW": "科技賦能實幹。結合 Cloudflare Workers / R2、EdgeOne 加速、Nginx 反向代理與 GitHub Actions 遠端 CI，讓線上服務高效穩定、行穩致遠。", "en": "Tech empowering action: combining Cloudflare Workers / R2, EdgeOne CDN, Nginx proxies and GitHub Actions CI for steady, long-term reliability." },
 
         // 理念与坚持
-        "开放与坚持": { "zh-TW": "開放與堅持", "en": "Open & Consistent" },
-        "用扎实的小项目记录成长": { "zh-TW": "用紮實的小專案記錄成長", "en": "Growing Through Real, Small Projects" },
-        "作为一名高一在读的自学者，我更愿意通过解决真实需求来学习技术——从博客和壁纸分发，到统一登录、存储调度与小工具开发。": { "zh-TW": "作為一名高一在讀的自學者，我更願意透過解決真實需求來學習技術——從部落格和桌布分發，到統一登入、儲存調度與小工具開發。", "en": "As a self-taught high school freshman, I learn best by solving real needs—from blogs and wallpaper delivery to SSO, storage pools and handy utilities." },
-        "比起追逐复杂概念，我更在意代码是否干净可维护、页面是否对所有人友好，以及分享的经验能否帮后来者少走弯路。": { "zh-TW": "比起追逐複雜概念，我更在意程式碼是否乾淨可維護、頁面是否對所有人友善，以及分享的經驗能否幫後來者少走彎路。", "en": "Rather than chasing hype, I care about maintainable code, inclusive pages and notes that help other learners skip common pitfalls." },
-        "文档沉淀与知识分享": { "zh-TW": "文件沉澱與知識分享", "en": "Documentation & Open Notes" },
-        "在博客与开源仓库中持续记录配置过程、排障笔记与架构设计，让每一次折腾都留下可复用的参考。": { "zh-TW": "在部落格與開源儲存庫中持續記錄設定過程、排障筆記與架構設計，讓每一次實作都留下可複用的參考。", "en": "Logging setup guides, debugging notes and architecture decisions on my blog and GitHub so every experiment leaves reusable references." },
-        "无障碍与隐私友好": { "zh-TW": "無障礙與隱私友善", "en": "Accessible & Privacy-Friendly" },
-        "重视语义化标签、键盘焦点、明暗对比度与本地优先的数据策略，尽量减少不必要的数据采集。": { "zh-TW": "重視語意化標籤、鍵盤焦點、明暗對比度與本地優先的資料策略，盡量減少不必要的資料採集。", "en": "Prioritizing semantic HTML, keyboard focus, strong contrast and local-first handling to avoid unnecessary data collection." },
+        "初心与担当": { "zh-TW": "初心與擔當", "en": "Aspiration & Responsibility" },
+        "请党放心，强国有我 · 用扎实项目践行青春担当": { "zh-TW": "請黨放心，強國有我 · 用紮實專案實踐青春擔當", "en": "Dedicated Youth · Practicing Responsibility Through Real Projects" },
+        "作为一名高一在读的入团积极分子与学生分会干事，我牢记“不忘初心、牢记使命”，把“青春逢盛世，奋斗正当时”融入日常学习与课余实践，用代码解决身边的真实需求。": { "zh-TW": "作為一名高一在讀的入團積極分子與學生分會幹事，我牢記「不忘初心、牢記使命」，把「青春逢盛世，奮鬥正當時」融入日常學習與課餘實踐，用程式解決身邊的真實需求。", "en": "As a 10th-grade Youth League activist and Student Union officer, I stay true to our original aspiration and weave youthful dedication into daily study and coding." },
+        "比起追逐虚浮概念，我更信奉“撸起袖子加油干”：注重代码可维护、页面无障碍，乐于分享开源经验与学习笔记，与同学们在数字时代互帮互助、共同进步。": { "zh-TW": "比起追逐虛浮概念，我更信奉「擼起袖子加油幹」：注重程式碼可維護、頁面無障礙，樂於分享開源經驗與學習筆記，與同學們在數位時代互幫互助、共同進步。", "en": "Rather than chasing empty hype, I roll up my sleeves for solid work—maintainable code, accessible pages and open notes so classmates grow together." },
+        "文档沉淀与知识共享": { "zh-TW": "文件沉澱與知識共享", "en": "Documentation & Knowledge Sharing" },
+        "“一花独放不是春，百花齐放春满园。”在博客与开源仓库中持续记录配置过程与排障笔记，传播正能量，让经验成为大家共同的财富。": { "zh-TW": "「一花獨放不是春，百花齊放春滿園。」在部落格與開源儲存庫中持續記錄設定過程與排障筆記，傳播正能量，讓經驗成為大家共同的財富。", "en": "'A single flower does not make a spring.' Documenting setup guides and debugging notes on my blog and GitHub to share positive energy and collective knowledge." },
+        "以人为本与隐私友好": { "zh-TW": "以人為本與隱私友善", "en": "People-First & Privacy-Friendly" },
+        "坚持“以人民为中心”与无障碍规范，重视语义化标签、键盘焦点、明暗对比度与本地优先策略，用心守护每一位访客的浏览体验与数据安全。": { "zh-TW": "堅持「以人民為中心」與無障礙規範，重視語意化標籤、鍵盤焦點、明暗對比度與本地優先策略，用心守護每一位造訪者的瀏覽體驗與資料安全。", "en": "Upholding people-centered accessibility with semantic HTML, keyboard focus, strong contrast and local-first privacy to protect every visitor." },
 
         // 关键指标
         "关键指标": { "zh-TW": "關鍵指標", "en": "Snapshot" },
         "高一": { "zh-TW": "高一", "en": "Grade 10" },
-        "当前就读年级 / Grade": { "zh-TW": "目前就讀年級 / Grade", "en": "Current Grade" },
+        "年级 · 入团积极分子 / Grade": { "zh-TW": "年級 · 入團積極分子 / Grade", "en": "Grade & Youth League Activist" },
         "上线项目与服务 / Live Projects": { "zh-TW": "上線專案與服務 / Live Projects", "en": "Live Projects & Services" },
         "代码累计提交 / Commits": { "zh-TW": "程式碼累計提交 / Commits", "en": "Total Commits" },
         "开源收获关注 / GitHub Stars": { "zh-TW": "開源收穫關注 / GitHub Stars", "en": "GitHub Stars" },
@@ -241,16 +241,16 @@
 
     const PAGE_META = {
         "zh-CN": {
-            title: "Yaoxi | 瑶曦的个人主页 - 高一独立开发者",
-            description: "瑶曦 Yaoxi 的个人主页。高一在读独立开发者，在课余时间探索前端、Node.js 全栈服务与边缘计算，构建博客、壁纸站、AI 生图、统一认证与云存储池等线上项目。"
+            title: "Yaoxi | 瑶曦个人主页 - 高一独立开发者 · 入团积极分子",
+            description: "瑶曦 Yaoxi 的个人主页。高一在读独立开发者、入团积极分子，牢记青年兴则国家兴，课余探索前端、全栈服务与边缘计算，以科技自立自强践行数字中国、服务同学。"
         },
         "zh-TW": {
-            title: "Yaoxi | 瑤曦的個人首頁 - 高一獨立開發者",
-            description: "瑤曦 Yaoxi 的個人首頁。高一在讀獨立開發者，在課餘時間探索前端、Node.js 全端服務與邊緣運算，建置部落格、桌布站、AI 生圖、統一認證與雲端儲存池等線上專案。"
+            title: "Yaoxi | 瑤曦個人首頁 - 高一獨立開發者 · 入團積極分子",
+            description: "瑤曦 Yaoxi 的個人首頁。高一在讀獨立開發者、入團積極分子，牢記青年興則國家興，課餘探索前端、全端服務與邊緣運算，以科技自立自強踐行數位中國、服務同學。"
         },
         "en": {
-            title: "Yaoxi | High School Independent Developer",
-            description: "Personal homepage of Yaoxi, a 10th-grade independent developer building web apps, Node.js services, SSO, R2 storage tools and edge-accelerated projects."
+            title: "Yaoxi | High School Developer & Youth League Activist",
+            description: "Personal homepage of Yaoxi, a 10th-grade independent developer and Youth League activist building web apps, Node.js services, SSO and R2 storage tools to serve classmates."
         }
     };
 

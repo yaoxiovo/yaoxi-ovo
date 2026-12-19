@@ -181,7 +181,17 @@ img { display: block; max-width: 100%; }
   border-radius: 0 calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0;
   background: #412b36;
 }
-.hero-visual img { position: absolute; width: 100%; height: 100%; object-fit: cover; object-position: 62% center; }
+.hero-slide-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 28%;
+  opacity: 0;
+  transition: opacity .45s ease;
+}
+.hero-slide-img.active { opacity: 1; }
 
 .hero-actions { grid-column: 1; grid-row: 2; display: flex; align-items: center; gap: 14px; padding: 0 clamp(20px, 4vw, 56px) 20px; }
 .carousel-controls, .carousel-indicators { display: flex; align-items: center; gap: 6px; }
@@ -235,8 +245,30 @@ img { display: block; max-width: 100%; }
 .project-card {
   display: flex;
   flex-direction: column;
+  overflow: hidden;
+  transition: border-color .22s ease, transform .22s ease;
+}
+.project-card:hover, .project-card:focus-within { transform: translateY(-2px); }
+.project-poster {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--soft);
+  border-bottom: 1px solid var(--line);
+}
+.project-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+  transition: transform .35s ease;
+}
+.project-card:hover .project-poster img { transform: scale(1.03); }
+.project-card-body {
+  display: flex;
+  flex-direction: column;
   align-items: flex-start;
   gap: 12px;
+  flex: 1;
   padding: clamp(18px, 2.6vw, 28px);
 }
 .project-card-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; }
@@ -263,9 +295,9 @@ img { display: block; max-width: 100%; }
   font-weight: 600;
 }
 .card-image-box { aspect-ratio: 2 / 1; overflow: hidden; background: var(--soft); border-bottom: 1px solid var(--line); }
-.card-avatar-img { width: 100%; height: 100%; object-fit: cover; }
-.news-card:first-child .card-image-box { display: grid; place-items: center; background: radial-gradient(ellipse at center, var(--surface), var(--soft)); }
-.news-card:first-child .card-avatar-img { width: clamp(76px, 10vw, 128px); height: auto; aspect-ratio: 1; border-radius: 50%; border: 3px solid var(--surface); }
+.card-avatar-img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; transition: transform .35s ease; }
+.news-card:hover .card-avatar-img { transform: scale(1.03); }
+.poster-portrait { object-position: center 20%; }
 .card-info-box { padding: clamp(16px, 2vw, 26px); flex: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
 .card-date { color: var(--accent); font-size: .72rem; font-weight: 700; }
 .card-news-title, .pillar-title { font-size: clamp(1.05rem, 1.65vw, 1.3rem); line-height: 1.35; }
@@ -425,202 +457,6 @@ img { display: block; max-width: 100%; }
 .ri-sun-cloudy-line::before, .ri-sunset-line::before {
   content: "☀";
   font-family: system-ui, sans-serif;
-}
-
-/* --- 涂山苏苏图集 & 壁纸下载板块 --- */
-.section-lead {
-  color: var(--muted);
-  font-size: .92rem;
-  margin: -10px 0 18px;
-  max-width: 68ch;
-}
-
-.susu-gallery-grid, .wallpaper-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-}
-
-.susu-card, .wallpaper-card {
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  background: var(--surface);
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  transition: border-color .22s ease, transform .22s ease;
-}
-
-.susu-card:hover, .wallpaper-card:hover,
-.susu-card:focus-within, .wallpaper-card:focus-within {
-  border-color: var(--accent);
-  transform: translateY(-2px);
-}
-
-.susu-card-media, .wallpaper-preview {
-  position: relative;
-  width: 100%;
-  padding: 0;
-  border: 0;
-  background: var(--soft);
-  overflow: hidden;
-  display: block;
-}
-
-.susu-card-media { aspect-ratio: 1152 / 896; }
-.wp-ratio-pc { aspect-ratio: 16 / 9; }
-.wp-ratio-mobile { aspect-ratio: 9 / 12; }
-
-.susu-card-media img, .wallpaper-preview img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform .35s ease;
-}
-
-.susu-card:hover .susu-card-media img,
-.wallpaper-card:hover .wallpaper-preview img {
-  transform: scale(1.04);
-}
-
-.susu-zoom-badge, .wp-badge {
-  position: absolute;
-  right: 10px;
-  bottom: 10px;
-  padding: 4px 10px;
-  border-radius: 999px;
-  background: rgba(25, 23, 21, .76);
-  color: #fff2e5;
-  font-size: .72rem;
-  font-weight: 600;
-  backdrop-filter: blur(6px);
-}
-
-.susu-card-body {
-  padding: clamp(14px, 2vw, 22px);
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  flex: 1;
-}
-
-.susu-tag {
-  align-self: flex-start;
-  padding: 2px 9px;
-  border-radius: 999px;
-  background: var(--soft);
-  color: var(--accent);
-  font-size: .72rem;
-  font-weight: 700;
-}
-
-.susu-card-title, .wallpaper-title {
-  font-size: 1.02rem;
-  line-height: 1.35;
-}
-
-.susu-card-desc, .wallpaper-spec {
-  color: var(--muted);
-  font-size: .85rem;
-}
-
-.wallpaper-toolbar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 18px;
-}
-
-.wallpaper-toolbar .section-lead { margin: 0; }
-
-.wallpaper-filters {
-  display: inline-flex;
-  gap: 6px;
-  padding: 4px;
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  background: var(--surface);
-}
-
-.wp-filter-btn {
-  padding: 6px 12px;
-  border: 0;
-  border-radius: 8px;
-  background: transparent;
-  color: var(--muted);
-  font-size: .8rem;
-  font-weight: 600;
-}
-
-.wp-filter-btn.active, .wp-filter-btn:hover {
-  background: var(--soft);
-  color: var(--accent);
-}
-
-.wallpaper-card.is-hidden { display: none; }
-
-.wallpaper-meta {
-  padding: 14px 16px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  margin-top: auto;
-}
-
-.wp-download-btn {
-  flex-shrink: 0;
-  padding: 7px 12px;
-  border-radius: 9px;
-  background: var(--action);
-  color: var(--on-action);
-  font-size: .78rem;
-  font-weight: 700;
-  text-decoration: none;
-}
-
-.wp-download-btn:hover { opacity: .9; }
-
-/* 灯箱弹窗 */
-.lightbox-box {
-  width: min(960px, 100%);
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: clamp(14px, 2.5vw, 22px);
-  box-shadow: 0 20px 64px #0008;
-  display: grid;
-  gap: 14px;
-}
-
-.lightbox-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-}
-
-.lightbox-title { font-size: 1.05rem; }
-.lightbox-actions { display: flex; gap: 8px; align-items: center; }
-
-.lightbox-stage {
-  display: grid;
-  place-items: center;
-  background: var(--page);
-  border-radius: 14px;
-  overflow: hidden;
-  max-height: 76vh;
-}
-
-.lightbox-stage img {
-  max-width: 100%;
-  max-height: 76vh;
-  width: auto;
-  height: auto;
-  object-fit: contain;
 }
 
 /* --- 涂山苏苏看板娘 (CSS/JS 分层动画) --- */
@@ -941,12 +777,7 @@ img { display: block; max-width: 100%; }
   50% { transform: translateY(-8px); opacity: 1; }
 }
 
-@media (max-width: 800px) {
-  .susu-gallery-grid, .wallpaper-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-
 @media (max-width: 620px) {
-  .susu-gallery-grid, .wallpaper-grid { grid-template-columns: minmax(0, 1fr); }
   .susu-mascot { width: 112px; right: 10px; bottom: 10px; }
   .susu-mascot.is-mini { width: 82px; }
   .susu-controls { opacity: 1; }

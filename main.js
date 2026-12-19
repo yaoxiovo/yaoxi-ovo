@@ -231,43 +231,7 @@
         "播放/暂停背景音乐": { "zh-TW": "播放/暫停背景音樂", "en": "Play or pause background music" },
         "关闭偏好设置": { "zh-TW": "關閉偏好設定", "en": "Close preferences" },
 
-        // 涂山苏苏图集、壁纸下载与看板娘
-        "涂山苏苏图集": { "zh-TW": "塗山蘇蘇圖集", "en": "Tushan Susu Gallery" },
-        "《狐妖小红娘》涂山苏苏特别企划：金橘色长发、尖尖狐耳、碧绿眼眸、粉白古式大白袖、冰糖葫芦与五彩棒。点击任意插画可查看大图。": { "zh-TW": "《狐妖小紅娘》塗山蘇蘇特別企劃：金橘色長髮、尖尖狐耳、碧綠眼眸、粉白古式大白袖、冰糖葫蘆與五彩棒。點擊任意插畫可查看大圖。", "en": "Tushan Susu showcase: golden-orange hair, fox ears, emerald eyes, pink-white wide-sleeve robe, candied hawthorn and rainbow lollipops. Click any artwork to zoom." },
-        "查看大图": { "zh-TW": "查看大圖", "en": "Zoom in" },
-        "元气瞬间": { "zh-TW": "元氣瞬間", "en": "Lively Moment" },
-        "涂山草地奔跑": { "zh-TW": "塗山草地奔跑", "en": "Running on Tushan Meadow" },
-        "脚铃清脆作响，粉白大袖随风扬起，一手冰糖葫芦一手五彩棒奔向阳光。": { "zh-TW": "腳鈴清脆作響，粉白大袖隨風揚起，一手冰糖葫蘆一手五彩棒奔向陽光。", "en": "Ankle bells chime as her pink-and-white sleeves flutter toward the sunlit meadow." },
-        "日常零食": { "zh-TW": "日常零食", "en": "Daily Treat" },
-        "吃冰糖葫芦特写": { "zh-TW": "吃冰糖葫蘆特寫", "en": "Enjoying Candied Hawthorn" },
-        "只要手里有甜甜的冰糖葫芦，呆萌小狐狸就能开心一整天。": { "zh-TW": "只要手裡有甜甜的冰糖葫蘆，呆萌小狐狸就能開心一整天。", "en": "With a sweet candied hawthorn stick in hand, this little fox stays happy all day." },
-        "红线仙修炼": { "zh-TW": "紅線仙修煉", "en": "Matchmaker Magic" },
-        "五彩棒奇幻施法": { "zh-TW": "五彩棒奇幻施法", "en": "Rainbow Lollipop Spell" },
-        "挥动五彩棒唤醒绚丽光晕，哪怕常常迷糊也在努力成为真正的红线仙。": { "zh-TW": "揮動五彩棒喚醒絢麗光暈，哪怕常常迷糊也在努力成為真正的紅線仙。", "en": "Waving her rainbow lollipop to summon colorful magic glow in earnest matchmaker training." },
-        "萌趣互动": { "zh-TW": "萌趣互動", "en": "Playful Moment" },
-        "与小狐狸玩耍": { "zh-TW": "與小狐狸玩耍", "en": "Playing with Little Foxes" },
-        "和毛茸茸的小狐狸一起打闹，涂山的午后总是格外温柔治愈。": { "zh-TW": "和毛茸茸的小狐狸一起打鬧，塗山的午後總是格外溫柔治癒。", "en": "Playful afternoons in Tushan alongside fluffy little foxes feel warm and soothing." },
-        "雨中漫步": { "zh-TW": "雨中漫步", "en": "Rainy Stroll" },
-        "雨天撑红伞": { "zh-TW": "雨天撐紅傘", "en": "Red Umbrella in the Rain" },
-        "细雨滴落在红伞上，碧绿眼眸映着水光，安静又灵动。": { "zh-TW": "細雨滴落在紅傘上，碧綠眼眸映著水光，安靜又靈動。", "en": "Gentle raindrops patter on her red umbrella while emerald eyes shimmer softly." },
-        "冬日暖意": { "zh-TW": "冬日暖意", "en": "Winter Warmth" },
-        "雪天围巾哈气": { "zh-TW": "雪天圍巾哈氣", "en": "Snowy Day & Cozy Scarf" },
-        "飘雪的日子裹紧软绵绵的围巾，呼出一口暖白雾气，等你一起回家。": { "zh-TW": "飄雪的日子裹緊軟綿綿的圍巾，呼出一口暖白霧氣，等你一起回家。", "en": "Wrapped in a soft scarf on a snowy day, breathing warm mist while waiting for you." },
-
-        "提供 PC 横屏（1792×1024）与移动端竖屏（1024×1792）原图，支持在线预览与一键保存。": { "zh-TW": "提供 PC 橫屏（1792×1024）與行動端直屏（1024×1792）原圖，支援線上預覽與一鍵儲存。", "en": "High-res PC landscape (1792×1024) and mobile portrait (1024×1792) wallpapers ready to preview and download." },
-        "全部": { "zh-TW": "全部", "en": "All" },
-        "PC 横屏": { "zh-TW": "PC 橫屏", "en": "PC Landscape" },
-        "移动竖屏": { "zh-TW": "行動直屏", "en": "Mobile Portrait" },
-        "下载原图": { "zh-TW": "下載原圖", "en": "Download" },
-        "桌面横屏高清 PNG": { "zh-TW": "桌面橫屏高畫質 PNG", "en": "Desktop HD PNG" },
-        "手机竖屏高清 PNG": { "zh-TW": "手機直屏高畫質 PNG", "en": "Mobile HD PNG" },
-        "涂山草地 · 阳光小憩": { "zh-TW": "塗山草地 · 陽光小憩", "en": "Tushan Meadow · Sunlit Nap" },
-        "苦情树下 · 落樱仰望": { "zh-TW": "苦情樹下 · 落櫻仰望", "en": "Bitter-Love Tree · Sakura Gaze" },
-        "夜晚涂山 · 灯会糖葫芦": { "zh-TW": "夜晚塗山 · 燈會糖葫蘆", "en": "Tushan Night · Lantern Festival" },
-        "草地躺卧 · 阳光洒脸": { "zh-TW": "草地躺臥 · 陽光灑臉", "en": "Sunlit Meadow · Close-up" },
-        "苦情树下 · 落樱回眸": { "zh-TW": "苦情樹下 · 落櫻回眸", "en": "Bitter-Love Tree · Looking Back" },
-        "窗边暖阳 · 怀抱天书": { "zh-TW": "窗邊暖陽 · 懷抱天書", "en": "Sunlit Window · Pure Love Scroll" },
-        "图片预览": { "zh-TW": "圖片預覽", "en": "Image Preview" },
+        // 涂山苏苏看板娘
         "唤回苏苏": { "zh-TW": "喚回蘇蘇", "en": "Show Susu" },
         "涂山苏苏看板娘": { "zh-TW": "塗山蘇蘇看板娘", "en": "Tushan Susu Mascot" },
         "和苏苏聊天": { "zh-TW": "和蘇蘇聊天", "en": "Talk to Susu" },
@@ -630,6 +594,7 @@
     // --- 3. 轮播图横幅逻辑 (Carousel Banner) ---
     function initCarousel() {
         const slides = document.querySelectorAll(".carousel-slide");
+        const heroImgs = document.querySelectorAll(".hero-slide-img");
         const dots = document.querySelectorAll(".indicator-dot");
         const btnPrev = document.querySelector(".btn-prev");
         const btnNext = document.querySelector(".btn-next");
@@ -645,6 +610,7 @@
                 slide.classList.remove("active");
                 slide.setAttribute("aria-hidden", "true");
             });
+            heroImgs.forEach(img => img.classList.remove("active"));
             dots.forEach(dot => {
                 dot.classList.remove("active");
                 dot.setAttribute("aria-current", "false");
@@ -653,6 +619,9 @@
             currentIndex = (index + slides.length) % slides.length;
             slides[currentIndex].classList.add("active");
             slides[currentIndex].setAttribute("aria-hidden", "false");
+            if (heroImgs[currentIndex]) {
+                heroImgs[currentIndex].classList.add("active");
+            }
             
             if (dots[currentIndex]) {
                 dots[currentIndex].classList.add("active");
@@ -1107,80 +1076,7 @@
         }
     }
 
-    // --- 9. 苏苏图集灯箱与壁纸筛选 ---
-    function initSusuGalleryAndWallpapers() {
-        const filterBtns = document.querySelectorAll("[data-wp-filter]");
-        const wpCards = document.querySelectorAll(".wallpaper-card");
-        filterBtns.forEach((btn) => {
-            btn.addEventListener("click", () => {
-                const filter = btn.getAttribute("data-wp-filter") || "all";
-                filterBtns.forEach((b) => {
-                    const active = b === btn;
-                    b.classList.toggle("active", active);
-                    b.setAttribute("aria-pressed", String(active));
-                });
-                wpCards.forEach((card) => {
-                    const type = card.getAttribute("data-wp-type");
-                    card.hidden = filter !== "all" && type !== filter;
-                });
-            });
-        });
-
-        const lightbox = document.getElementById("susu-lightbox");
-        const lbImg = document.getElementById("lightbox-img");
-        const lbTitle = document.getElementById("lightbox-title");
-        const lbDownload = document.getElementById("lightbox-download");
-        if (!lightbox || !lbImg || !lbTitle || !lbDownload) return;
-
-        let lastTrigger = null;
-
-        function openLightbox(src, title) {
-            if (!src) return;
-            lastTrigger = document.activeElement;
-            lbImg.src = src;
-            lbImg.alt = title || translateCopy("图片预览");
-            lbTitle.textContent = title || translateCopy("图片预览");
-            lbDownload.href = src;
-            lbDownload.setAttribute("download", src.split("/").pop() || "tushan-susu.png");
-            lightbox.classList.add("active");
-            lightbox.querySelector("[data-close-lightbox]")?.focus();
-        }
-
-        function closeLightbox() {
-            if (!lightbox.classList.contains("active")) return;
-            lightbox.classList.remove("active");
-            lbImg.src = "";
-            if (lastTrigger instanceof HTMLElement) {
-                lastTrigger.focus();
-            }
-        }
-
-        document.querySelectorAll("[data-lightbox-src]").forEach((el) => {
-            el.addEventListener("click", (event) => {
-                const trigger = event.currentTarget;
-                if (!(trigger instanceof HTMLElement)) return;
-                const src = trigger.getAttribute("data-lightbox-src");
-                const title = trigger.getAttribute("data-lightbox-title") || "";
-                openLightbox(src, title);
-            });
-        });
-
-        lightbox.addEventListener("click", (event) => {
-            const target = event.target;
-            if (!(target instanceof Element)) return;
-            if (target.closest("[data-close-lightbox]") || !target.closest(".lightbox-box")) {
-                closeLightbox();
-            }
-        });
-
-        document.addEventListener("keydown", (event) => {
-            if (event.key === "Escape" && lightbox.classList.contains("active")) {
-                closeLightbox();
-            }
-        });
-    }
-
-    // --- 10. 涂山苏苏看板娘 (CSS/JS 分层动画与交互) ---
+    // --- 9. 涂山苏苏看板娘 (CSS/JS 分层动画与交互) ---
     function initSusuMascot() {
         const mascot = document.getElementById("susu-mascot");
         const stage = document.getElementById("susu-stage");
@@ -1472,7 +1368,6 @@
         initModals();
         initSkillFill();
         initUmamiStats(); // 开启真实 API 数据抓取与渲染
-        initSusuGalleryAndWallpapers();
         initSusuMascot();
     });
 

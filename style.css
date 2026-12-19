@@ -187,7 +187,7 @@ img { display: block; max-width: 100%; }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center center;
+  object-position: center 28%;
   opacity: 0;
   transition: opacity .45s ease;
 }
@@ -259,7 +259,7 @@ img { display: block; max-width: 100%; }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center center;
+  object-position: center 25%;
   transition: transform .35s ease;
 }
 .project-card:hover .project-poster img { transform: scale(1.03); }
@@ -295,7 +295,7 @@ img { display: block; max-width: 100%; }
   font-weight: 600;
 }
 .card-image-box { aspect-ratio: 2 / 1; overflow: hidden; background: var(--soft); border-bottom: 1px solid var(--line); }
-.card-avatar-img { width: 100%; height: 100%; object-fit: cover; object-position: center center; transition: transform .35s ease; }
+.card-avatar-img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; transition: transform .35s ease; }
 .news-card:hover .card-avatar-img { transform: scale(1.03); }
 .poster-portrait { object-position: center 20%; }
 .card-info-box { padding: clamp(16px, 2vw, 26px); flex: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }

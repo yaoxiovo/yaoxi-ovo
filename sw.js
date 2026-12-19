@@ -1,9 +1,12 @@
-const CACHE_NAME = "yaoxi-home-v12-portfolio";
+const CACHE_NAME = "yaoxi-home-v14-susu";
 const SHELL_CACHE = [
   "/",
   "/index.html",
-  "/style.css?v=12-portfolio",
-  "/main.js?v=12-portfolio",
+  "/style.css?v=14-susu",
+  "/main.js?v=14-susu",
+  "/assets/susu/mascot-happy-alpha.png",
+  "/assets/susu/mascot-shy-alpha.png",
+  "/assets/susu/mascot-sleepy-alpha.png",
   "/assets/img/avatar.avif",
   "/assets/img/carousel_bg_1.avif",
   "/assets/img/project_blog.avif",

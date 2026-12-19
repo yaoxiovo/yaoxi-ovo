@@ -61,6 +61,8 @@
         "启用 JavaScript 后可体验完整的多语言切换、主题调节与轮播交互。": { "zh-TW": "啟用 JavaScript 後可體驗完整的多語言切換、主題調節與輪播互動。", "en": "Enable JavaScript for full language switching, theme controls and carousel interactions." },
         "瑶曦": { "zh-TW": "瑤曦", "en": "Yaoxi" },
         "简介": { "zh-TW": "簡介", "en": "About" },
+        "苏苏图集": { "zh-TW": "蘇蘇圖集", "en": "Susu Gallery" },
+        "壁纸下载": { "zh-TW": "桌布下載", "en": "Wallpapers" },
         "项目": { "zh-TW": "專案", "en": "Projects" },
         "技术方向": { "zh-TW": "技術方向", "en": "Focus" },
         "理念": { "zh-TW": "理念", "en": "Values" },
@@ -227,7 +229,50 @@
         "交互与界面设计": { "zh-TW": "互動與介面設計", "en": "Interaction and interface design" },
         "与我沟通交流": { "zh-TW": "與我聯絡交流", "en": "Get in touch" },
         "播放/暂停背景音乐": { "zh-TW": "播放/暫停背景音樂", "en": "Play or pause background music" },
-        "关闭偏好设置": { "zh-TW": "關閉偏好設定", "en": "Close preferences" }
+        "关闭偏好设置": { "zh-TW": "關閉偏好設定", "en": "Close preferences" },
+
+        // 涂山苏苏图集、壁纸下载与看板娘
+        "涂山苏苏图集": { "zh-TW": "塗山蘇蘇圖集", "en": "Tushan Susu Gallery" },
+        "《狐妖小红娘》涂山苏苏特别企划：金橘色长发、尖尖狐耳、碧绿眼眸、粉白古式大白袖、冰糖葫芦与五彩棒。点击任意插画可查看大图。": { "zh-TW": "《狐妖小紅娘》塗山蘇蘇特別企劃：金橘色長髮、尖尖狐耳、碧綠眼眸、粉白古式大白袖、冰糖葫蘆與五彩棒。點擊任意插畫可查看大圖。", "en": "Tushan Susu showcase: golden-orange hair, fox ears, emerald eyes, pink-white wide-sleeve robe, candied hawthorn and rainbow lollipops. Click any artwork to zoom." },
+        "查看大图": { "zh-TW": "查看大圖", "en": "Zoom in" },
+        "元气瞬间": { "zh-TW": "元氣瞬間", "en": "Lively Moment" },
+        "涂山草地奔跑": { "zh-TW": "塗山草地奔跑", "en": "Running on Tushan Meadow" },
+        "脚铃清脆作响，粉白大袖随风扬起，一手冰糖葫芦一手五彩棒奔向阳光。": { "zh-TW": "腳鈴清脆作響，粉白大袖隨風揚起，一手冰糖葫蘆一手五彩棒奔向陽光。", "en": "Ankle bells chime as her pink-and-white sleeves flutter toward the sunlit meadow." },
+        "日常零食": { "zh-TW": "日常零食", "en": "Daily Treat" },
+        "吃冰糖葫芦特写": { "zh-TW": "吃冰糖葫蘆特寫", "en": "Enjoying Candied Hawthorn" },
+        "只要手里有甜甜的冰糖葫芦，呆萌小狐狸就能开心一整天。": { "zh-TW": "只要手裡有甜甜的冰糖葫蘆，呆萌小狐狸就能開心一整天。", "en": "With a sweet candied hawthorn stick in hand, this little fox stays happy all day." },
+        "红线仙修炼": { "zh-TW": "紅線仙修煉", "en": "Matchmaker Magic" },
+        "五彩棒奇幻施法": { "zh-TW": "五彩棒奇幻施法", "en": "Rainbow Lollipop Spell" },
+        "挥动五彩棒唤醒绚丽光晕，哪怕常常迷糊也在努力成为真正的红线仙。": { "zh-TW": "揮動五彩棒喚醒絢麗光暈，哪怕常常迷糊也在努力成為真正的紅線仙。", "en": "Waving her rainbow lollipop to summon colorful magic glow in earnest matchmaker training." },
+        "萌趣互动": { "zh-TW": "萌趣互動", "en": "Playful Moment" },
+        "与小狐狸玩耍": { "zh-TW": "與小狐狸玩耍", "en": "Playing with Little Foxes" },
+        "和毛茸茸的小狐狸一起打闹，涂山的午后总是格外温柔治愈。": { "zh-TW": "和毛茸茸的小狐狸一起打鬧，塗山的午後總是格外溫柔治癒。", "en": "Playful afternoons in Tushan alongside fluffy little foxes feel warm and soothing." },
+        "雨中漫步": { "zh-TW": "雨中漫步", "en": "Rainy Stroll" },
+        "雨天撑红伞": { "zh-TW": "雨天撐紅傘", "en": "Red Umbrella in the Rain" },
+        "细雨滴落在红伞上，碧绿眼眸映着水光，安静又灵动。": { "zh-TW": "細雨滴落在紅傘上，碧綠眼眸映著水光，安靜又靈動。", "en": "Gentle raindrops patter on her red umbrella while emerald eyes shimmer softly." },
+        "冬日暖意": { "zh-TW": "冬日暖意", "en": "Winter Warmth" },
+        "雪天围巾哈气": { "zh-TW": "雪天圍巾哈氣", "en": "Snowy Day & Cozy Scarf" },
+        "飘雪的日子裹紧软绵绵的围巾，呼出一口暖白雾气，等你一起回家。": { "zh-TW": "飄雪的日子裹緊軟綿綿的圍巾，呼出一口暖白霧氣，等你一起回家。", "en": "Wrapped in a soft scarf on a snowy day, breathing warm mist while waiting for you." },
+
+        "提供 PC 横屏（1792×1024）与移动端竖屏（1024×1792）原图，支持在线预览与一键保存。": { "zh-TW": "提供 PC 橫屏（1792×1024）與行動端直屏（1024×1792）原圖，支援線上預覽與一鍵儲存。", "en": "High-res PC landscape (1792×1024) and mobile portrait (1024×1792) wallpapers ready to preview and download." },
+        "全部": { "zh-TW": "全部", "en": "All" },
+        "PC 横屏": { "zh-TW": "PC 橫屏", "en": "PC Landscape" },
+        "移动竖屏": { "zh-TW": "行動直屏", "en": "Mobile Portrait" },
+        "下载原图": { "zh-TW": "下載原圖", "en": "Download" },
+        "桌面横屏高清 PNG": { "zh-TW": "桌面橫屏高畫質 PNG", "en": "Desktop HD PNG" },
+        "手机竖屏高清 PNG": { "zh-TW": "手機直屏高畫質 PNG", "en": "Mobile HD PNG" },
+        "涂山草地 · 阳光小憩": { "zh-TW": "塗山草地 · 陽光小憩", "en": "Tushan Meadow · Sunlit Nap" },
+        "苦情树下 · 落樱仰望": { "zh-TW": "苦情樹下 · 落櫻仰望", "en": "Bitter-Love Tree · Sakura Gaze" },
+        "夜晚涂山 · 灯会糖葫芦": { "zh-TW": "夜晚塗山 · 燈會糖葫蘆", "en": "Tushan Night · Lantern Festival" },
+        "草地躺卧 · 阳光洒脸": { "zh-TW": "草地躺臥 · 陽光灑臉", "en": "Sunlit Meadow · Close-up" },
+        "苦情树下 · 落樱回眸": { "zh-TW": "苦情樹下 · 落櫻回眸", "en": "Bitter-Love Tree · Looking Back" },
+        "窗边暖阳 · 怀抱天书": { "zh-TW": "窗邊暖陽 · 懷抱天書", "en": "Sunlit Window · Pure Love Scroll" },
+        "图片预览": { "zh-TW": "圖片預覽", "en": "Image Preview" },
+        "唤回苏苏": { "zh-TW": "喚回蘇蘇", "en": "Show Susu" },
+        "涂山苏苏看板娘": { "zh-TW": "塗山蘇蘇看板娘", "en": "Tushan Susu Mascot" },
+        "和苏苏聊天": { "zh-TW": "和蘇蘇聊天", "en": "Talk to Susu" },
+        "缩小或恢复看板娘": { "zh-TW": "縮小或恢復看板娘", "en": "Toggle compact size" },
+        "隐藏看板娘": { "zh-TW": "隱藏看板娘", "en": "Hide mascot" }
     };
 
     const PAGE_META = {
@@ -1062,6 +1107,359 @@
         }
     }
 
+    // --- 9. 苏苏图集灯箱与壁纸筛选 ---
+    function initSusuGalleryAndWallpapers() {
+        const filterBtns = document.querySelectorAll("[data-wp-filter]");
+        const wpCards = document.querySelectorAll(".wallpaper-card");
+        filterBtns.forEach((btn) => {
+            btn.addEventListener("click", () => {
+                const filter = btn.getAttribute("data-wp-filter") || "all";
+                filterBtns.forEach((b) => {
+                    const active = b === btn;
+                    b.classList.toggle("active", active);
+                    b.setAttribute("aria-pressed", String(active));
+                });
+                wpCards.forEach((card) => {
+                    const type = card.getAttribute("data-wp-type");
+                    card.hidden = filter !== "all" && type !== filter;
+                });
+            });
+        });
+
+        const lightbox = document.getElementById("susu-lightbox");
+        const lbImg = document.getElementById("lightbox-img");
+        const lbTitle = document.getElementById("lightbox-title");
+        const lbDownload = document.getElementById("lightbox-download");
+        if (!lightbox || !lbImg || !lbTitle || !lbDownload) return;
+
+        let lastTrigger = null;
+
+        function openLightbox(src, title) {
+            if (!src) return;
+            lastTrigger = document.activeElement;
+            lbImg.src = src;
+            lbImg.alt = title || translateCopy("图片预览");
+            lbTitle.textContent = title || translateCopy("图片预览");
+            lbDownload.href = src;
+            lbDownload.setAttribute("download", src.split("/").pop() || "tushan-susu.png");
+            lightbox.classList.add("active");
+            lightbox.querySelector("[data-close-lightbox]")?.focus();
+        }
+
+        function closeLightbox() {
+            if (!lightbox.classList.contains("active")) return;
+            lightbox.classList.remove("active");
+            lbImg.src = "";
+            if (lastTrigger instanceof HTMLElement) {
+                lastTrigger.focus();
+            }
+        }
+
+        document.querySelectorAll("[data-lightbox-src]").forEach((el) => {
+            el.addEventListener("click", (event) => {
+                const trigger = event.currentTarget;
+                if (!(trigger instanceof HTMLElement)) return;
+                const src = trigger.getAttribute("data-lightbox-src");
+                const title = trigger.getAttribute("data-lightbox-title") || "";
+                openLightbox(src, title);
+            });
+        });
+
+        lightbox.addEventListener("click", (event) => {
+            const target = event.target;
+            if (!(target instanceof Element)) return;
+            if (target.closest("[data-close-lightbox]") || !target.closest(".lightbox-box")) {
+                closeLightbox();
+            }
+        });
+
+        document.addEventListener("keydown", (event) => {
+            if (event.key === "Escape" && lightbox.classList.contains("active")) {
+                closeLightbox();
+            }
+        });
+    }
+
+    // --- 10. 涂山苏苏看板娘 (CSS/JS 分层动画与交互) ---
+    function initSusuMascot() {
+        const mascot = document.getElementById("susu-mascot");
+        const stage = document.getElementById("susu-stage");
+        const sprite = document.getElementById("susu-sprite");
+        const earLeft = document.getElementById("susu-ear-left");
+        const earRight = document.getElementById("susu-ear-right");
+        const bubble = document.getElementById("susu-bubble");
+        const bubbleText = document.getElementById("susu-bubble-text");
+        const fxLayer = document.getElementById("susu-fx-layer");
+        const talkBtn = document.getElementById("susu-talk-btn");
+        const miniBtn = document.getElementById("susu-mini-btn");
+        const closeBtn = document.getElementById("susu-close-btn");
+        const restoreBtn = document.getElementById("susu-restore-btn");
+
+        if (!mascot || !stage || !sprite || !earLeft || !earRight || !bubble || !bubbleText) return;
+
+        const SPRITES = {
+            happy: "/assets/susu/mascot-happy-alpha.png",
+            shy: "/assets/susu/mascot-shy-alpha.png",
+            sleepy: "/assets/susu/mascot-sleepy-alpha.png"
+        };
+
+        // 预加载三种表情立绘
+        Object.values(SPRITES).forEach((url) => {
+            const preload = new Image();
+            preload.src = url;
+        });
+
+        const LINES = {
+            "zh-CN": [
+                "道士哥哥，要来一根冰糖葫芦吗？",
+                "苏苏会努力背好《纯爱天篇》的！",
+                "五彩棒拿好，今天也要元气满满哦~",
+                "呜……刚刚是不是有狐耳轻轻动了一下？",
+                "写代码累了的话，苏苏陪你休息一会儿吧。",
+                "苦情树下的风好温柔呀，一起来许愿吧！",
+                "脚上的小铃铛叮铃铃响的时候，好运就来啦~"
+            ],
+            "zh-TW": [
+                "道士哥哥，要來一根冰糖葫蘆嗎？",
+                "蘇蘇會努力背好《純愛天篇》的！",
+                "五彩棒拿好，今天也要元氣滿滿哦~",
+                "嗚……剛剛是不是有狐耳輕輕動了一下？",
+                "寫程式累了的話，蘇蘇陪你休息一會兒吧。",
+                "苦情樹下的風好溫柔呀，一起來許願吧！",
+                "腳上的小鈴鐺叮鈴鈴響的時候，好運就來啦~"
+            ],
+            "en": [
+                "Want a sweet candied hawthorn stick?",
+                "Susu is studying the Pure Love Scroll very hard!",
+                "Grab a rainbow lollipop and stay cheerful today~",
+                "Did my fluffy fox ears just twitch?",
+                "Take a little break with Susu if coding gets tiring!",
+                "The breeze under the Bitter-Love Tree feels so gentle.",
+                "When my ankle bells chime, good luck is on the way~"
+            ]
+        };
+
+        const SLEEP_LINE = {
+            "zh-CN": "呼……糖葫芦……好甜……Zzz",
+            "zh-TW": "呼……糖葫蘆……好甜……Zzz",
+            "en": "Mmm... candied hawthorn... Zzz"
+        };
+
+        let currentState = "happy";
+        let bubbleTimer = null;
+        let idleTimer = null;
+        let blinkTimer = null;
+        let earTimer = null;
+        let lastLineIdx = -1;
+
+        function setSpriteState(state) {
+            currentState = SPRITES[state] ? state : "happy";
+            mascot.setAttribute("data-state", currentState);
+            const src = SPRITES[currentState];
+            if (sprite.getAttribute("src") !== src) {
+                sprite.src = src;
+                earLeft.src = src;
+                earRight.src = src;
+            }
+        }
+
+        function showBubble(text, duration = 4200) {
+            bubbleText.textContent = text;
+            bubble.classList.add("is-visible");
+            clearTimeout(bubbleTimer);
+            bubbleTimer = setTimeout(() => {
+                bubble.classList.remove("is-visible");
+            }, duration);
+        }
+
+        function speakRandom() {
+            const lang = document.documentElement.lang || "zh-CN";
+            const pool = LINES[lang] || LINES["zh-CN"];
+            let idx = Math.floor(Math.random() * pool.length);
+            if (pool.length > 1 && idx === lastLineIdx) {
+                idx = (idx + 1) % pool.length;
+            }
+            lastLineIdx = idx;
+            showBubble(pool[idx]);
+        }
+
+        function spawnFx(symbols = ["✨", "🍡", "🌸", "💛"]) {
+            if (!fxLayer) return;
+            for (let i = 0; i < 3; i += 1) {
+                const p = document.createElement("span");
+                p.className = "susu-fx-particle";
+                p.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+                p.style.left = `${24 + Math.random() * 52}%`;
+                p.style.top = `${18 + Math.random() * 34}%`;
+                fxLayer.appendChild(p);
+                setTimeout(() => p.remove(), 1150);
+            }
+        }
+
+        function resetIdleTimer() {
+            clearTimeout(idleTimer);
+            if (currentState === "sleepy") {
+                setSpriteState("happy");
+            }
+            idleTimer = setTimeout(() => {
+                if (!mascot.hidden) {
+                    setSpriteState("sleepy");
+                    const lang = document.documentElement.lang || "zh-CN";
+                    showBubble(SLEEP_LINE[lang] || SLEEP_LINE["zh-CN"], 3500);
+                }
+            }, 30000);
+        }
+
+        function scheduleBlink() {
+            clearTimeout(blinkTimer);
+            blinkTimer = setTimeout(() => {
+                if (!mascot.hidden && currentState !== "sleepy") {
+                    mascot.classList.add("is-blinking");
+                    setTimeout(() => mascot.classList.remove("is-blinking"), 130);
+                }
+                scheduleBlink();
+            }, 2600 + Math.random() * 2800);
+        }
+
+        function scheduleEarTwitch() {
+            clearTimeout(earTimer);
+            earTimer = setTimeout(() => {
+                if (!mascot.hidden && currentState !== "sleepy") {
+                    mascot.classList.add("is-ear-twitch");
+                    setTimeout(() => mascot.classList.remove("is-ear-twitch"), 480);
+                }
+                scheduleEarTwitch();
+            }, 3500 + Math.random() * 3500);
+        }
+
+        function triggerInteract() {
+            resetIdleTimer();
+            const nextState = currentState === "happy" ? "shy" : "happy";
+            setSpriteState(nextState);
+            mascot.classList.remove("is-excited");
+            void mascot.offsetWidth;
+            mascot.classList.add("is-excited");
+            setTimeout(() => mascot.classList.remove("is-excited"), 650);
+            spawnFx(nextState === "shy" ? ["💕", "🍡", "🌸"] : ["✨", "🌟", "🍭"]);
+            speakRandom();
+        }
+
+        // 拖动支持（鼠标 + 触摸）
+        let dragging = false;
+        let moved = false;
+        let startX = 0;
+        let startY = 0;
+        let origLeft = 0;
+        let origTop = 0;
+
+        stage.addEventListener("pointerdown", (event) => {
+            if (event.button !== 0 && event.pointerType === "mouse") return;
+            const rect = mascot.getBoundingClientRect();
+            dragging = true;
+            moved = false;
+            startX = event.clientX;
+            startY = event.clientY;
+            origLeft = rect.left;
+            origTop = rect.top;
+            mascot.classList.add("is-dragging");
+            stage.setPointerCapture?.(event.pointerId);
+        });
+
+        stage.addEventListener("pointermove", (event) => {
+            if (!dragging) return;
+            const dx = event.clientX - startX;
+            const dy = event.clientY - startY;
+            if (!moved && Math.hypot(dx, dy) > 6) {
+                moved = true;
+                resetIdleTimer();
+            }
+            if (!moved) return;
+
+            const maxLeft = Math.max(8, window.innerWidth - mascot.offsetWidth - 8);
+            const maxTop = Math.max(8, window.innerHeight - mascot.offsetHeight - 8);
+            const nextLeft = Math.min(maxLeft, Math.max(8, origLeft + dx));
+            const nextTop = Math.min(maxTop, Math.max(8, origTop + dy));
+            mascot.style.left = `${nextLeft}px`;
+            mascot.style.top = `${nextTop}px`;
+            mascot.style.right = "auto";
+            mascot.style.bottom = "auto";
+        });
+
+        function endDrag(event) {
+            if (!dragging) return;
+            dragging = false;
+            mascot.classList.remove("is-dragging");
+            if (stage.hasPointerCapture?.(event.pointerId)) {
+                stage.releasePointerCapture(event.pointerId);
+            }
+            if (!moved) {
+                triggerInteract();
+            }
+        }
+
+        stage.addEventListener("pointerup", endDrag);
+        stage.addEventListener("pointercancel", endDrag);
+        stage.addEventListener("keydown", (event) => {
+            if (event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                triggerInteract();
+            }
+        });
+
+        talkBtn?.addEventListener("click", (event) => {
+            event.stopPropagation();
+            resetIdleTimer();
+            speakRandom();
+        });
+
+        function applyMiniState(isMini) {
+            mascot.classList.toggle("is-mini", isMini);
+            localStorage.setItem("susuMascotMini", String(isMini));
+        }
+
+        function applyHiddenState(isHidden) {
+            mascot.hidden = isHidden;
+            if (restoreBtn) restoreBtn.hidden = !isHidden;
+            localStorage.setItem("susuMascotHidden", String(isHidden));
+            if (!isHidden) {
+                resetIdleTimer();
+                speakRandom();
+            }
+        }
+
+        miniBtn?.addEventListener("click", (event) => {
+            event.stopPropagation();
+            applyMiniState(!mascot.classList.contains("is-mini"));
+        });
+
+        closeBtn?.addEventListener("click", (event) => {
+            event.stopPropagation();
+            applyHiddenState(true);
+        });
+
+        restoreBtn?.addEventListener("click", () => {
+            applyHiddenState(false);
+        });
+
+        // 恢复保存的显隐与大小偏好（移动端默认缩小）
+        const savedMini = localStorage.getItem("susuMascotMini");
+        const isMobile = window.matchMedia("(max-width: 620px)").matches;
+        applyMiniState(savedMini !== null ? savedMini === "true" : isMobile);
+
+        const savedHidden = localStorage.getItem("susuMascotHidden") === "true";
+        if (savedHidden) {
+            mascot.hidden = true;
+            if (restoreBtn) restoreBtn.hidden = false;
+        } else {
+            setTimeout(() => speakRandom(), 1400);
+        }
+
+        setSpriteState("happy");
+        resetIdleTimer();
+        scheduleBlink();
+        scheduleEarTwitch();
+    }
+
     // --- 初始化执行 ---
     document.addEventListener("DOMContentLoaded", () => {
         initTheme();
@@ -1074,6 +1472,8 @@
         initModals();
         initSkillFill();
         initUmamiStats(); // 开启真实 API 数据抓取与渲染
+        initSusuGalleryAndWallpapers();
+        initSusuMascot();
     });
 
     // --- 8. PWA Service Worker 注册 ---

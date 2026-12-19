@@ -426,3 +426,535 @@ img { display: block; max-width: 100%; }
   content: "☀";
   font-family: system-ui, sans-serif;
 }
+
+/* --- 涂山苏苏图集 & 壁纸下载板块 --- */
+.section-lead {
+  color: var(--muted);
+  font-size: .92rem;
+  margin: -10px 0 18px;
+  max-width: 68ch;
+}
+
+.susu-gallery-grid, .wallpaper-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.susu-card, .wallpaper-card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: border-color .22s ease, transform .22s ease;
+}
+
+.susu-card:hover, .wallpaper-card:hover,
+.susu-card:focus-within, .wallpaper-card:focus-within {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.susu-card-media, .wallpaper-preview {
+  position: relative;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: var(--soft);
+  overflow: hidden;
+  display: block;
+}
+
+.susu-card-media { aspect-ratio: 1152 / 896; }
+.wp-ratio-pc { aspect-ratio: 16 / 9; }
+.wp-ratio-mobile { aspect-ratio: 9 / 12; }
+
+.susu-card-media img, .wallpaper-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .35s ease;
+}
+
+.susu-card:hover .susu-card-media img,
+.wallpaper-card:hover .wallpaper-preview img {
+  transform: scale(1.04);
+}
+
+.susu-zoom-badge, .wp-badge {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(25, 23, 21, .76);
+  color: #fff2e5;
+  font-size: .72rem;
+  font-weight: 600;
+  backdrop-filter: blur(6px);
+}
+
+.susu-card-body {
+  padding: clamp(14px, 2vw, 22px);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.susu-tag {
+  align-self: flex-start;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--soft);
+  color: var(--accent);
+  font-size: .72rem;
+  font-weight: 700;
+}
+
+.susu-card-title, .wallpaper-title {
+  font-size: 1.02rem;
+  line-height: 1.35;
+}
+
+.susu-card-desc, .wallpaper-spec {
+  color: var(--muted);
+  font-size: .85rem;
+}
+
+.wallpaper-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.wallpaper-toolbar .section-lead { margin: 0; }
+
+.wallpaper-filters {
+  display: inline-flex;
+  gap: 6px;
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.wp-filter-btn {
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--muted);
+  font-size: .8rem;
+  font-weight: 600;
+}
+
+.wp-filter-btn.active, .wp-filter-btn:hover {
+  background: var(--soft);
+  color: var(--accent);
+}
+
+.wallpaper-card.is-hidden { display: none; }
+
+.wallpaper-meta {
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.wp-download-btn {
+  flex-shrink: 0;
+  padding: 7px 12px;
+  border-radius: 9px;
+  background: var(--action);
+  color: var(--on-action);
+  font-size: .78rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.wp-download-btn:hover { opacity: .9; }
+
+/* 灯箱弹窗 */
+.lightbox-box {
+  width: min(960px, 100%);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: clamp(14px, 2.5vw, 22px);
+  box-shadow: 0 20px 64px #0008;
+  display: grid;
+  gap: 14px;
+}
+
+.lightbox-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.lightbox-title { font-size: 1.05rem; }
+.lightbox-actions { display: flex; gap: 8px; align-items: center; }
+
+.lightbox-stage {
+  display: grid;
+  place-items: center;
+  background: var(--page);
+  border-radius: 14px;
+  overflow: hidden;
+  max-height: 76vh;
+}
+
+.lightbox-stage img {
+  max-width: 100%;
+  max-height: 76vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+/* --- 涂山苏苏看板娘 (CSS/JS 分层动画) --- */
+.susu-mascot {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 6;
+  width: 158px;
+  user-select: none;
+  touch-action: none;
+  transition: opacity .25s ease, transform .25s ease;
+}
+
+.susu-mascot.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(18px) scale(.9);
+}
+
+.susu-mascot.is-mini {
+  width: 106px;
+}
+
+.susu-bubble {
+  position: absolute;
+  bottom: calc(100% + 6px);
+  right: 6px;
+  width: max-content;
+  max-width: 220px;
+  padding: 9px 12px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: .78rem;
+  line-height: 1.45;
+  box-shadow: 0 10px 28px #0004;
+  opacity: 0;
+  transform: translateY(6px);
+  pointer-events: none;
+  transition: opacity .22s ease, transform .22s ease;
+}
+
+.susu-bubble.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.susu-bubble::after {
+  content: "";
+  position: absolute;
+  right: 22px;
+  top: 100%;
+  border: 6px solid transparent;
+  border-top-color: var(--surface);
+}
+
+.susu-controls {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  z-index: 5;
+  display: flex;
+  gap: 4px;
+  opacity: 0;
+  transition: opacity .2s ease;
+}
+
+.susu-mascot:hover .susu-controls,
+.susu-mascot:focus-within .susu-controls,
+.susu-mascot.show-controls .susu-controls {
+  opacity: 1;
+}
+
+.susu-ctrl-btn {
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: .72rem;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 3px 10px #0003;
+}
+
+.susu-ctrl-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.susu-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 448 / 576;
+  cursor: grab;
+  outline: none;
+}
+
+.susu-stage:active { cursor: grabbing; }
+
+.susu-shadow {
+  position: absolute;
+  left: 20%;
+  right: 20%;
+  bottom: 2%;
+  height: 10%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(0, 0, 0, .34), transparent 72%);
+  animation: susu-shadow-pulse 3.4s ease-in-out infinite;
+}
+
+.susu-tail-layer {
+  position: absolute;
+  left: -8%;
+  bottom: 18%;
+  width: 48%;
+  z-index: 1;
+  transform-origin: 85% 75%;
+  animation: susu-tail-wag 2.8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.susu-mascot.is-excited .susu-tail-layer {
+  animation-duration: .65s;
+}
+
+.susu-mascot[data-state="sleepy"] .susu-tail-layer {
+  animation-duration: 5.2s;
+}
+
+.susu-tail-svg { width: 100%; height: auto; display: block; filter: drop-shadow(0 4px 8px rgba(0,0,0,.2)); }
+
+.susu-body-layer {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  transform-origin: 50% 92%;
+  animation: susu-breathe 3.4s ease-in-out infinite;
+}
+
+.susu-mascot.is-excited .susu-body-layer {
+  animation: susu-hop .52s cubic-bezier(.34, 1.56, .64, 1);
+}
+
+.susu-sprite, .susu-ear-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.susu-sprite {
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, .28));
+}
+
+/* 狐耳分层：裁剪左右耳区域做独立微抖 */
+.susu-ear-left {
+  clip-path: polygon(4% 12%, 44% 12%, 44% 36%, 4% 36%);
+  transform-origin: 36% 28%;
+}
+
+.susu-ear-right {
+  clip-path: polygon(56% 12%, 96% 12%, 96% 36%, 56% 36%);
+  transform-origin: 64% 28%;
+}
+
+.susu-mascot.is-ear-twitch .susu-ear-left {
+  animation: susu-ear-l .45s ease-in-out;
+}
+
+.susu-mascot.is-ear-twitch .susu-ear-right {
+  animation: susu-ear-r .45s ease-in-out;
+}
+
+/* 眨眼眼睑层 */
+.susu-blink-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.susu-eyelid {
+  position: absolute;
+  top: 33.5%;
+  width: 11%;
+  height: 7%;
+  border-radius: 50%;
+  border-bottom: 3px solid #593326;
+  background: linear-gradient(to bottom, #ffd8be, #f7c3a3);
+  transform: scaleY(0);
+  transform-origin: center top;
+  opacity: 0;
+}
+
+.susu-eyelid-left { left: 37%; }
+.susu-eyelid-right { left: 53%; }
+
+.susu-mascot.is-blinking .susu-eyelid {
+  opacity: 1;
+  transform: scaleY(1);
+  transition: transform .07s ease;
+}
+
+.susu-mascot[data-state="sleepy"] .susu-eyelid {
+  display: none;
+}
+
+/* 特效粒子与 Zzz */
+.susu-fx-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.susu-fx-particle {
+  position: absolute;
+  font-size: 1rem;
+  animation: susu-float-up 1.1s ease-out forwards;
+}
+
+.susu-zzz {
+  position: absolute;
+  top: 8%;
+  right: 10%;
+  z-index: 4;
+  display: flex;
+  gap: 2px;
+  color: var(--accent);
+  font-weight: 700;
+  font-size: .85rem;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.susu-mascot[data-state="sleepy"] .susu-zzz {
+  opacity: 1;
+}
+
+.susu-mascot[data-state="sleepy"] .susu-zzz span {
+  animation: susu-zzz-float 2.2s ease-in-out infinite;
+}
+
+.susu-mascot[data-state="sleepy"] .susu-zzz span:nth-child(2) { animation-delay: .35s; }
+.susu-mascot[data-state="sleepy"] .susu-zzz span:nth-child(3) { animation-delay: .7s; }
+
+.susu-restore-btn {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 6;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: .78rem;
+  font-weight: 700;
+  box-shadow: 0 8px 24px #0004;
+}
+
+.susu-restore-btn[hidden] { display: none; }
+.susu-restore-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+@keyframes susu-breathe {
+  0%, 100% { transform: translateY(0) scaleY(1); }
+  50% { transform: translateY(-4px) scaleY(1.015); }
+}
+
+@keyframes susu-shadow-pulse {
+  0%, 100% { transform: scale(1); opacity: .75; }
+  50% { transform: scale(.92); opacity: .52; }
+}
+
+@keyframes susu-tail-wag {
+  0%, 100% { transform: rotate(-6deg); }
+  50% { transform: rotate(9deg); }
+}
+
+@keyframes susu-ear-l {
+  0%, 100% { transform: rotate(0deg); }
+  35% { transform: rotate(-10deg); }
+  70% { transform: rotate(4deg); }
+}
+
+@keyframes susu-ear-r {
+  0%, 100% { transform: rotate(0deg); }
+  35% { transform: rotate(10deg); }
+  70% { transform: rotate(-4deg); }
+}
+
+@keyframes susu-hop {
+  0% { transform: translateY(0) scale(1); }
+  40% { transform: translateY(-14px) scale(1.03, .98); }
+  70% { transform: translateY(2px) scale(.98, 1.02); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+@keyframes susu-float-up {
+  0% { opacity: 1; transform: translateY(0) scale(.8); }
+  100% { opacity: 0; transform: translateY(-42px) scale(1.25); }
+}
+
+@keyframes susu-zzz-float {
+  0%, 100% { transform: translateY(0); opacity: .45; }
+  50% { transform: translateY(-8px); opacity: 1; }
+}
+
+@media (max-width: 800px) {
+  .susu-gallery-grid, .wallpaper-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 620px) {
+  .susu-gallery-grid, .wallpaper-grid { grid-template-columns: minmax(0, 1fr); }
+  .susu-mascot { width: 112px; right: 10px; bottom: 10px; }
+  .susu-mascot.is-mini { width: 82px; }
+  .susu-controls { opacity: 1; }
+  .susu-bubble { max-width: 175px; font-size: .72rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .susu-body-layer, .susu-tail-layer, .susu-shadow, .susu-zzz span {
+    animation: none !important;
+  }
+}

@@ -1,9 +1,9 @@
-const CACHE_NAME = "yaoxi-home-v15-susu-poster";
+const CACHE_NAME = "yaoxi-home-v16-cyl-copy";
 const SHELL_CACHE = [
   "/",
   "/index.html",
-  "/style.css?v=15-susu-poster",
-  "/main.js?v=15-susu-poster",
+  "/style.css?v=16-cyl-copy",
+  "/main.js?v=16-cyl-copy",
   "/assets/susu/mascot-happy-alpha.png",
   "/assets/susu/mascot-shy-alpha.png",
   "/assets/susu/mascot-sleepy-alpha.png",
